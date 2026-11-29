@@ -8172,6 +8172,18 @@
     "date_added": "2026-11-22"
   },
   {
+    "name": "SunnyHacks Jan 2027",
+    "organizer": "SunnyHacks",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2027-01-25",
+    "end_date": "2027-02-01",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://sunnyhacks-jan-2027.devpost.com/",
+    "date_added": "2026-11-29"
+  },
+  {
     "name": "NSH @RPI 2027",
     "organizer": "NSBE-SHPE RPI",
     "location": "RPI DCC ",
