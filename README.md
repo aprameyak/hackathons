@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->686 hackathons tracked<!-- /STATS -->
+<!-- STATS -->687 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -29,6 +29,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Zyrelyx Global AI Hackathon | Zyrelyx | Virtual | Virtual | Dec 1–7, 2026 | All | $15,000 | <a href="https://zyrelyx-global-ai-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | FRONTIER//26 | LoveHack | Virtual | Virtual | Dec 4–11, 2026 | All | Unknown | 🔒 | Nov 14 |
 | Open Sourcery F26 Showcase | Open Sourcery | University of Maryland – Iribe Center | In-Person | Dec 4–11, 2026 | All | Unknown | <a href="https://open-sourcery-f26-showcase.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
+| Women's Health Research Acceleration Challenge | Nucleate | Yale Labs | In-Person | Dec 4–6, 2026 | All | $1,000 | <a href="https://whrac.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | BUILD 4 ALL | CS4ALL | Virtual | Virtual | Dec 5–12, 2026 | All | Unknown | <a href="https://build4all.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
 | Hack AI x Stan | Stan | Stan HQ - Toronto | In-Person | Dec 5–6, 2026 | All | Unknown | <a href="https://hackai-toronto.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
 | HackSussex GameJam 2026 | HackSussex | Brighton | In-Person | Dec 5–6, 2026 | All | Unknown | <a href="https://hacksussex-gamejam-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
