@@ -8124,6 +8124,18 @@
     "date_added": "2026-11-25"
   },
   {
+    "name": "AI for Humanity",
+    "organizer": "GlobalInnovationLeague",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://ai-for-humanity.devpost.com/",
+    "date_added": "2026-12-01"
+  },
+  {
     "name": "HackTheCure",
     "organizer": "HackTheCure",
     "location": "Virtual",
