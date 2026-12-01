@@ -641,7 +641,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Brilliant Move | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.thebrilliantmove.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | Pixel Forge Jam #2 [Haunted Edition] | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://pixelforgejam.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | CSI Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.csihacks.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
-| Cove Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.covehacks.dev/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
+| Cove Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Sep 3 |
 | ccuhacks v1 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://ccuhacks.in" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | CipherHacks 2026 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Sep 3 |
 | Girls Got Game Jam | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.girlsgotgamejam.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
@@ -661,7 +661,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | OCSEFHacks 2 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://ocsefhacks.org" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | HSHacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Sep 3 |
 | NighthawkHacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.nighthawkhacks.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
-| Los Altos Hacks X | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.losaltoshacks.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
+| Los Altos Hacks X | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Sep 3 |
 | Blu's Hacks 2026 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://blushacks.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | Viking Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Sep 3 |
 | Ponderosa Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://ponderosa-hacks.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
