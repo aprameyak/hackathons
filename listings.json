@@ -7932,6 +7932,18 @@
     "date_added": "2026-11-28"
   },
   {
+    "name": "Westlake_Chaparrals_Hack",
+    "organizer": "Westlake High School",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-12",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://chaparrals.devpost.com/",
+    "date_added": "2026-12-01"
+  },
+  {
     "name": "Hackstead: Winterfest",
     "organizer": "Hackstead",
     "location": "Virtual",
