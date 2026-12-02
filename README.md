@@ -71,7 +71,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Falcon Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://falconhacks2026.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
 | Founding-100 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Oct 18 |
 | Hack The Rex | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hacktherex.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
-| Mango Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://mangohacks.ecily.org" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 23 |
+| Mango Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Oct 23 |
 | Pakistan Hardware Hack 27 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://teenhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 29 |
 | Teens Hack Houston | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://tripleh.space/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | UnlockedHacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://unlockedhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |
@@ -595,7 +595,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | UofTHacks | University of Toronto | Toronto, ON | In-Person | Dates TBA | College | Unknown | 🔒 | Sep 3 |
 | QHacks | Queen's University | Kingston, ON | In-Person | Dates TBA | College | Unknown | <a href="https://qhacks.io" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | nwHacks | UBC | Vancouver, BC | In-Person | Dates TBA | College | Unknown | <a href="https://nwhacks.io" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
-| DeltaHacks | McMaster University | Hamilton, ON | In-Person | Dates TBA | College | Unknown | <a href="https://deltahacks.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
+| DeltaHacks | McMaster University | Hamilton, ON | In-Person | Dates TBA | College | Unknown | 🔒 | Sep 3 |
 | ETHGlobal NYC | ETHGlobal | New York, NY | In-Person | Dates TBA | All | Unknown | 🔒 | Sep 3 |
 | ETHGlobal San Francisco | ETHGlobal | San Francisco, CA | In-Person | Dates TBA | All | Unknown | 🔒 | Sep 3 |
 | ETHGlobal Brussels | ETHGlobal | Brussels, Belgium | In-Person | Dates TBA | All | Unknown | 🔒 | Sep 3 |
@@ -609,7 +609,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Civic Hack DC | Code for DC | Washington, DC | In-Person | Dates TBA | All | Unknown | 🔒 | Sep 3 |
 | In-Person7 countries, 7 hackathons, the adventure of a lifetime.click to see mor | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://horizons.hackclub.com/?ref=hackathons" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | Capitol | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://capitol.hackclub.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
-| RePlay Alexandria: Shipaton Edition | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://alexandria.party/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
+| RePlay Alexandria: Shipaton Edition | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Sep 3 |
 | Hack the Track | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hackthetrack.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | Animal Hack | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://animalhack.org" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | MoonStone | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Sep 3 |
