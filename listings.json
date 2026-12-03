@@ -8220,6 +8220,18 @@
     "date_added": "2026-12-01"
   },
   {
+    "name": "FrostByte",
+    "organizer": "Vraelis",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-10",
+    "open_to": "All",
+    "prize_pool": "$500",
+    "url": "https://frost-byte.devpost.com/",
+    "date_added": "2026-12-03"
+  },
+  {
     "name": "checkpoint 1 \u2014 games for good",
     "organizer": "Checkpoint",
     "location": "Virtual",
