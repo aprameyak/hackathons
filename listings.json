@@ -8052,6 +8052,18 @@
     "date_added": "2026-11-15"
   },
   {
+    "name": "Algosoup FDE Hackathon",
+    "organizer": "Algosoup",
+    "location": "Corgi Cafe",
+    "mode": "In-Person",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://algosoup-fde-hackathon.devpost.com/",
+    "date_added": "2026-12-03"
+  },
+  {
     "name": "Syntax Hacks 2026",
     "organizer": "Syntax Hacks Team",
     "location": "Virtual",
