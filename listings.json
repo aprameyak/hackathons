@@ -8100,6 +8100,18 @@
     "date_added": "2026-11-16"
   },
   {
+    "name": "hack55",
+    "organizer": "hack55",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-21",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://hack55.devpost.com/",
+    "date_added": "2026-12-03"
+  },
+  {
     "name": "CodeTheCure Winter Hackathon",
     "organizer": "CodeTheCure",
     "location": "Virtual",
