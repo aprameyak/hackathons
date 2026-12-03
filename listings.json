@@ -7944,6 +7944,18 @@
     "date_added": "2026-12-01"
   },
   {
+    "name": "Hack the Ridge 2026",
+    "organizer": "Hack The Ridge",
+    "location": "Iroquois Ridge Highschool",
+    "mode": "In-Person",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://hack-the-ridge-2026.devpost.com/",
+    "date_added": "2026-12-03"
+  },
+  {
     "name": "Hackstead: Winterfest",
     "organizer": "Hackstead",
     "location": "Virtual",

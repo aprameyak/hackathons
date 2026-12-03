@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->693 hackathons tracked<!-- /STATS -->
+<!-- STATS -->694 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -24,6 +24,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Women's Health Research Acceleration Challenge | Nucleate | Yale Labs | In-Person | Dec 4–6, 2026 | All | $1,000 | <a href="https://whrac.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | BUILD 4 ALL | CS4ALL | Virtual | Virtual | Dec 5–12, 2026 | All | Unknown | <a href="https://build4all.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
 | Hack AI x Stan | Stan | Stan HQ - Toronto | In-Person | Dec 5–6, 2026 | All | Unknown | <a href="https://hackai-toronto.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
+| Hack the Ridge 2026 | Hack The Ridge | Iroquois Ridge Highschool | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://hack-the-ridge-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 3 |
 | HackSussex GameJam 2026 | HackSussex | Brighton | In-Person | Dec 5–6, 2026 | All | Unknown | <a href="https://hacksussex-gamejam-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
 | NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience | NeuroTech@UIUC | Virtual | Virtual | Dec 5–6, 2026 | All | Unknown | <a href="https://neurohack-fall-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
 | Revolution | Hack Club Monterrey and High Coders MTY | Museo Del Acero Horno 3 | In-Person | Dec 5–6, 2026 | All | Unknown | <a href="https://revolution-mty2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
@@ -69,7 +70,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Earth Hacks 2027 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://earthhacks.dev" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 13 |
 | EvoHacks II | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://evohacks.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | Falcon Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://falconhacks2026.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
-| Founding-100 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Oct 18 |
 | Hack The Rex | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hacktherex.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | Mango Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Oct 23 |
 | Pakistan Hardware Hack 27 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://teenhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 29 |
@@ -316,6 +316,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Build The Next Big Thing with AI - Devmarketplace | devmarketplace | NED University | In-Person | Oct 19–22, 2026 | All | Unknown | <a href="https://build-next-big-thing-with-ai.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 14 |
 | uXperience Design Jam sponsored by Sunlife | Stratford School of Interaction Design | DMS - Stratford Campus | In-Person | Oct 19–24, 2026 | All | Unknown | <a href="https://uxperience-f26.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 15 |
 | HowdyHack 2026 | TAMUhack | Texas A＆M - Memorial Student Center | In-Person | Oct 19–25, 2026 | All | Unknown | 🔒 | Oct 20 |
+| Founding-100 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Oct 18 |
 | 804 Hacks | UW Blockchain Society | Randolph-Macon College - Birdsong Hall | In-Person | Oct 18, 2026 | All | $750 | <a href="https://804hacks.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 3 |
 | Hacktoberfest Hack Day Dhaka | UniDevs | EMK Center | In-Person | Oct 18, 2026 | All | Unknown | <a href="https://hacktoberfest-hack-day-dhaka.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 14 |
 | HuskyHack 2026:Phase 2 | SoundCreditUnion and UW Tacoma | University of Washington Tacoma | In-Person | Oct 18, 2026 | All | $15,000 | <a href="https://huskyhack2026phase2.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 14 |
