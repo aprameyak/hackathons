@@ -8196,6 +8196,18 @@
     "date_added": "2026-12-01"
   },
   {
+    "name": "ForgeHacks December 2026",
+    "organizer": "ForgeHacks",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "open_to": "All",
+    "prize_pool": "$11,808",
+    "url": "https://forgehacks-december-2026.devpost.com/",
+    "date_added": "2026-12-04"
+  },
+  {
     "name": "HackTheCure",
     "organizer": "HackTheCure",
     "location": "Virtual",
