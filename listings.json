@@ -7956,6 +7956,18 @@
     "date_added": "2026-12-03"
   },
   {
+    "name": "northstar",
+    "organizer": "northstar*",
+    "location": "DCTRL",
+    "mode": "In-Person",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://northstar.devpost.com/",
+    "date_added": "2026-12-04"
+  },
+  {
     "name": "Hackstead: Winterfest",
     "organizer": "Hackstead",
     "location": "Virtual",
