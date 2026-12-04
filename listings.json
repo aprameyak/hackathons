@@ -8280,6 +8280,18 @@
     "date_added": "2026-12-01"
   },
   {
+    "name": "Interloop AI Hackathon",
+    "organizer": "Interloop Consulting",
+    "location": "Delhi NCR",
+    "mode": "In-Person",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-07",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://interloop-ai-hackathon.devpost.com/",
+    "date_added": "2026-12-04"
+  },
+  {
     "name": "FrostByte",
     "organizer": "Vraelis",
     "location": "Virtual",
