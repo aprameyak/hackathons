@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->698 hackathons tracked<!-- /STATS -->
+<!-- STATS -->699 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -34,6 +34,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Westlake_Chaparrals_Hack | Westlake High School | Virtual | Virtual | Dec 5–12, 2026 | All | Unknown | <a href="https://chaparrals.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 1 |
 | Hackstead: Winterfest | Hackstead | Virtual | Virtual | Dec 6–20, 2026 | All | $430 | <a href="https://hackstead.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | TechArenaX Vibe Coding Challenge — Season 01 | TecharenaX | Virtual | Virtual | Dec 6–9, 2026 | All | $50 | <a href="https://techarenax-vcc-s01.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
+| Hack4Service: AcessHack | Hack4Service | Virtual | Virtual | Dec 7–18, 2026 | All | $35 | <a href="https://hack4service-neurohack.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | Circuitbreak 2026: Software Hackathon | GEAR Club | Gear Innovative International School | In-Person | Dec 8, 2026 | All | Unknown | <a href="https://circuitbreak-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | PromptWarsXSyntaxSquad | syntaxsquad | Virtual | Virtual | Dec 9, 2026 | All | Unknown | <a href="https://promptwarsxsyntaxsquad.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
 | Arioron Think 2026 | Arioron | Virtual | Virtual | Dec 10–17, 2026 | All | Unknown | <a href="https://arioron-think-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 15 |

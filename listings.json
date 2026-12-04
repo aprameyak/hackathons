@@ -7992,6 +7992,18 @@
     "date_added": "2026-11-26"
   },
   {
+    "name": "Hack4Service: AcessHack",
+    "organizer": "Hack4Service",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-18",
+    "open_to": "All",
+    "prize_pool": "$35",
+    "url": "https://hack4service-neurohack.devpost.com/",
+    "date_added": "2026-12-04"
+  },
+  {
     "name": "Circuitbreak 2026: Software Hackathon",
     "organizer": "GEAR Club",
     "location": "Gear Innovative International School",
