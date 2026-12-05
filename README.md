@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->704 hackathons tracked<!-- /STATS -->
+<!-- STATS -->705 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -30,6 +30,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | northstar | northstar* | DCTRL | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://northstar.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | Revolution | Hack Club Monterrey and High Coders MTY | Museo Del Acero Horno 3 | In-Person | Dec 5–6, 2026 | All | Unknown | <a href="https://revolution-mty2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
 | Sapiens: A hackathon for human intelligence | Entrepreneurs First & 529 Labs | Entrepreneurs First | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://sapiens-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 28 |
+| SpaceXAI x WiCS x Pava Center Hackathon: Idea to Startup | Women in CS (WiCS) at Johns Hopkins | Pava Center, Johns Hopkins University | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://wics-pava-idea-to-startup.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
 | VassarHacks 2026 | VC++ | Virtual | Virtual | Dec 5, 2026 | All | $350 | <a href="https://vassarhacks-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
 | VisionHacks | Inference Labs | Oakville, Canada | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://visionhacks.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | Westlake_Chaparrals_Hack | Westlake High School | Virtual | Virtual | Dec 5–12, 2026 | All | Unknown | <a href="https://chaparrals.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 1 |
