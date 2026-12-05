@@ -8460,6 +8460,18 @@
     "date_added": "2026-11-30"
   },
   {
+    "name": "Decisions Modeling for Greater Philadelphia",
+    "organizer": "Pennovation Works",
+    "location": "Pennovation Works",
+    "mode": "In-Person",
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-06",
+    "open_to": "All",
+    "prize_pool": "$100",
+    "url": "https://tbd-hackathon.devpost.com/",
+    "date_added": "2026-12-05"
+  },
+  {
     "name": "TreeHacks",
     "organizer": "Stanford University",
     "location": "Stanford, CA",
