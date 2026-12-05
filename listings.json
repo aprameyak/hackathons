@@ -8472,6 +8472,18 @@
     "date_added": "2026-12-05"
   },
   {
+    "name": "Columbia DevFest 2027",
+    "organizer": "Application Development Initiative (ADI)",
+    "location": "Columbia University",
+    "mode": "In-Person",
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-07",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://columbia-devfest-2027.devpost.com/",
+    "date_added": "2026-12-05"
+  },
+  {
     "name": "TreeHacks",
     "organizer": "Stanford University",
     "location": "Stanford, CA",
