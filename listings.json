@@ -8160,6 +8160,18 @@
     "date_added": "2026-11-28"
   },
   {
+    "name": "U-Tec Hackathon Gamma",
+    "organizer": "United Technical College",
+    "location": "Bharatpur-11, Chitwan",
+    "mode": "In-Person",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-18",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://u-tec-hackathon-gamma.devpost.com/",
+    "date_added": "2026-12-05"
+  },
+  {
     "name": "OVO Hack 48",
     "organizer": "Ovo Talent",
     "location": "Virtual",
