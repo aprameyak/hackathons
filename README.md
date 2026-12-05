@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->703 hackathons tracked<!-- /STATS -->
+<!-- STATS -->704 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -30,6 +30,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | northstar | northstar* | DCTRL | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://northstar.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | Revolution | Hack Club Monterrey and High Coders MTY | Museo Del Acero Horno 3 | In-Person | Dec 5–6, 2026 | All | Unknown | <a href="https://revolution-mty2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
 | Sapiens: A hackathon for human intelligence | Entrepreneurs First & 529 Labs | Entrepreneurs First | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://sapiens-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 28 |
+| VassarHacks 2026 | VC++ | Virtual | Virtual | Dec 5, 2026 | All | $350 | <a href="https://vassarhacks-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
 | VisionHacks | Inference Labs | Oakville, Canada | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://visionhacks.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | Westlake_Chaparrals_Hack | Westlake High School | Virtual | Virtual | Dec 5–12, 2026 | All | Unknown | <a href="https://chaparrals.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 1 |
 | Hackstead: Winterfest | Hackstead | Virtual | Virtual | Dec 6–20, 2026 | All | $430 | <a href="https://hackstead.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
@@ -76,7 +77,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | checkpoint journeys — hanoi | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://hanoi.checkpointhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
 | Earth Hacks 2027 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://earthhacks.dev" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 13 |
 | EvoHacks II | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://evohacks.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
-| Falcon Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://falconhacks2026.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
 | Hack The Rex | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hacktherex.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | Mango Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Oct 23 |
 | NextGen STEM Hackathon | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.nextgenstem.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
@@ -319,6 +319,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | United Arab Emirates vs Germany | World Hackathon Federation | Abu Dhabi | In-Person | Oct 22–23, 2026 | All | $10,000 | <a href="https://aevsge.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | United Arab Emirates vs France | World Hackathon Federation | Abu Dhabi | In-Person | Oct 21, 2026 | All | $10,000 | <a href="https://aevsfr.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
 | Engage 6.0 – Code with AI Hackathon | The Northcap University | The NorthCap University | In-Person | Oct 21–27, 2026 | All | Unknown | <a href="https://engage6.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
+| Falcon Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://falconhacks2026.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
 | Code For DFW | n/a | Virtual | Virtual | Oct 20–27, 2026 | All | Unknown | <a href="https://code-for-dfw.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 10 |
 | Hack to the Future | HackathonForEveryone | Virtual | Virtual | Oct 20–27, 2026 | All | Unknown | <a href="https://hack-to-the-missing-future-ai.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | SDC Hackathon 2026 | Xiamen University Malaysia | Xiamen University Malaysia | In-Person | Oct 19–24, 2026 | All | $5,500 | <a href="https://sdc-hackathon-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 10 |

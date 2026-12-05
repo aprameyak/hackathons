@@ -7992,6 +7992,18 @@
     "date_added": "2026-12-04"
   },
   {
+    "name": "VassarHacks 2026",
+    "organizer": "VC++",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "open_to": "All",
+    "prize_pool": "$350",
+    "url": "https://vassarhacks-2026.devpost.com/",
+    "date_added": "2026-12-05"
+  },
+  {
     "name": "Hackstead: Winterfest",
     "organizer": "Hackstead",
     "location": "Virtual",
