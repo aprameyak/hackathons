@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->710 hackathons tracked<!-- /STATS -->
+<!-- STATS -->711 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -47,6 +47,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | AI for Humanity | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | <a href="https://ai-for-humanity.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 1 |
 | CrackleHacks | Deific Studios | Virtual | Virtual | Dec 20–30, 2026 | All | $20 | <a href="https://cracklehacks.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | ForgeHacks December 2026 | ForgeHacks | Virtual | Virtual | Dec 20–27, 2026 | All | $11,808 | <a href="https://forgehacks-december-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
+| Global FinTech Innovation Challenge 2026 | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | <a href="https://global-fintech-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 6 |
 | Vibe Code Animated Maps | Mappi Studio | South Plainfield Library | In-Person | Dec 20, 2026 | All | Unknown | <a href="https://vibecode-animated-maps.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 15 |
 | HackTheCure | HackTheCure | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | <a href="https://hackthecure.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | evensonarisnord | HoustonHacks2026 | Virtual | Virtual | Dec 31, 2026 | All | $150 | <a href="https://evensonarisnord.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 15 |
