@@ -8064,6 +8064,18 @@
     "date_added": "2026-11-30"
   },
   {
+    "name": "HackRift 2026",
+    "organizer": "Singapore Institute of Technology",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-09",
+    "open_to": "All",
+    "prize_pool": "$1,750",
+    "url": "https://hackrift-2026-online.devpost.com/",
+    "date_added": "2026-12-06"
+  },
+  {
     "name": "PromptWarsXSyntaxSquad",
     "organizer": "syntaxsquad",
     "location": "Virtual",
