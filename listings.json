@@ -8100,6 +8100,18 @@
     "date_added": "2026-11-15"
   },
   {
+    "name": "Meltdown Hacks",
+    "organizer": "Markham Hackers",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-16",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://meltdown-hacks.devpost.com/",
+    "date_added": "2026-12-06"
+  },
+  {
     "name": "bitsxlaMarat\u00f3 2026",
     "organizer": "Hackers@UPC",
     "location": "FIB(Facultat d'Inform\u00e0tica de Barcelona)",
