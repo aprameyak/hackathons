@@ -8412,6 +8412,18 @@
     "date_added": "2026-11-21"
   },
   {
+    "name": "DeFy'27",
+    "organizer": "VIT Chennai",
+    "location": "VIT Chennai",
+    "mode": "In-Person",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://defy-27.devpost.com/",
+    "date_added": "2026-12-07"
+  },
+  {
     "name": "HackStorm 3.0: Sense, Think and Act",
     "organizer": "HackStorm",
     "location": "San Francisco, California, USA",
