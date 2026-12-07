@@ -8148,6 +8148,18 @@
     "date_added": "2026-11-15"
   },
   {
+    "name": "AI Sprouts Winter Hackathon",
+    "organizer": "AI Sprouts",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "open_to": "All",
+    "prize_pool": "$100",
+    "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+    "date_added": "2026-12-07"
+  },
+  {
     "name": "Algosoup FDE Hackathon",
     "organizer": "Algosoup",
     "location": "Corgi Cafe",
