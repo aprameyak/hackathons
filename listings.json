@@ -8076,6 +8076,18 @@
     "date_added": "2026-12-06"
   },
   {
+    "name": "CSAI RESEARCH | WINTER 26",
+    "organizer": "Cal Poly San Luis Obispo",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-31",
+    "open_to": "All",
+    "prize_pool": "$1,000",
+    "url": "https://csai-research-winter-26.devpost.com/",
+    "date_added": "2026-12-08"
+  },
+  {
     "name": "PromptWarsXSyntaxSquad",
     "organizer": "syntaxsquad",
     "location": "Virtual",
