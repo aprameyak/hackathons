@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->716 hackathons tracked<!-- /STATS -->
+<!-- STATS -->717 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -26,6 +26,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | CSAI RESEARCH \| WINTER 26 | Cal Poly San Luis Obispo | Virtual | Virtual | Dec 8–31, 2026 | All | $1,000 | <a href="https://csai-research-winter-26.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
 | HackRift 2026 | Singapore Institute of Technology | Virtual | Virtual | Dec 8–9, 2026 | All | $1,750 | <a href="https://hackrift-2026-online.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 6 |
 | PromptWarsXSyntaxSquad | syntaxsquad | Virtual | Virtual | Dec 9, 2026 | All | Unknown | <a href="https://promptwarsxsyntaxsquad.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
+| AI in Finance: Investing & Financial Decisions | Open Health AI Collective | Virtual | Virtual | Dec 10, 2026 – Jan 10, 2027 | All | Unknown | <a href="https://ai-in-finance-investing.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
 | Arioron Think 2026 | Arioron | Virtual | Virtual | Dec 10–17, 2026 | All | Unknown | <a href="https://arioron-think-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 15 |
 | Mel AI Demo Day & Vice City Game Night | mel | miami dade college | In-Person | Dec 10, 2026 | All | Unknown | <a href="https://miami-ai-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
 | Meltdown Hacks | Markham Hackers | Virtual | Virtual | Dec 10–16, 2026 | All | Unknown | <a href="https://meltdown-hacks.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 6 |
