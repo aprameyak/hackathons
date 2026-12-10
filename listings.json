@@ -8652,6 +8652,18 @@
     "date_added": "2026-12-05"
   },
   {
+    "name": "Stevens QuackHacks 2027",
+    "organizer": "Stevens Women in Computer Science",
+    "location": " SIT - Babbio Building",
+    "mode": "In-Person",
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-07",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://stevens-quackhacks-27.devpost.com/",
+    "date_added": "2026-12-10"
+  },
+  {
     "name": "TreeHacks",
     "organizer": "Stanford University",
     "location": "Stanford, CA",
