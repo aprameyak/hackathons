@@ -8160,6 +8160,18 @@
     "date_added": "2026-12-08"
   },
   {
+    "name": "Computational Science Challenge",
+    "organizer": "GlobalInnovationLeague",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-26",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://computational-science.devpost.com/",
+    "date_added": "2026-12-10"
+  },
+  {
     "name": "bitsxlaMarat\u00f3 2026",
     "organizer": "Hackers@UPC",
     "location": "FIB(Facultat d'Inform\u00e0tica de Barcelona)",
