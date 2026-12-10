@@ -8472,6 +8472,18 @@
     "date_added": "2026-12-07"
   },
   {
+    "name": "Haxiom Winter Hackathon",
+    "organizer": "Haxiom",
+    "location": "Redmond, WA, USA",
+    "mode": "In-Person",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://haxiom-winter-hackathon-32368.devpost.com/",
+    "date_added": "2026-12-10"
+  },
+  {
     "name": "HackStorm 3.0: Sense, Think and Act",
     "organizer": "HackStorm",
     "location": "San Francisco, California, USA",
