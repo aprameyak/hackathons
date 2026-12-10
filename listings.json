@@ -8244,6 +8244,18 @@
     "date_added": "2026-11-28"
   },
   {
+    "name": "TechFiesta'27",
+    "organizer": "Pune Institute of Computer Technology",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-20",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://techfiesta-27.devpost.com/",
+    "date_added": "2026-12-10"
+  },
+  {
     "name": "U-Tec Hackathon Gamma",
     "organizer": "United Technical College",
     "location": "Bharatpur-11, Chitwan",
