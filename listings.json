@@ -8508,6 +8508,18 @@
     "date_added": "2026-12-10"
   },
   {
+    "name": "AI-Agentathon",
+    "organizer": "Students in AI",
+    "location": "Sri Eshwar College of Engineering",
+    "mode": "In-Person",
+    "start_date": "2027-01-12",
+    "end_date": "2027-01-18",
+    "open_to": "All",
+    "prize_pool": "$375",
+    "url": "https://ai-agentathon.devpost.com/",
+    "date_added": "2026-12-11"
+  },
+  {
     "name": "HackStorm 3.0: Sense, Think and Act",
     "organizer": "HackStorm",
     "location": "San Francisco, California, USA",
