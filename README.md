@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->725 hackathons tracked<!-- /STATS -->
+<!-- STATS -->726 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -27,6 +27,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Ryze Hacks 2026 | ryze | Virtual | Virtual | Dec 10–18, 2026 | All | Unknown | <a href="https://ryzehacks.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 15 |
 | bitsxlaMarató 2026 | Hackers@UPC | FIB(Facultat d'Informàtica de Barcelona) | In-Person | Dec 11–13, 2026 | All | Unknown | <a href="https://bitsxlamarato-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | AI Sprouts Winter Hackathon | AI Sprouts | Virtual | Virtual | Dec 12, 2026 | All | $100 | <a href="https://ai-sprouts-winter-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 7 |
+| Global AI and Robotics Hackathon 2026 | IEEE RAS Studendent Branch at COMSAT ATD | Virtual | Virtual | Dec 12–13, 2026 | All | Unknown | <a href="https://aimlhacktathon2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | hack::peel 2026 | Absolute Robotics #4308 | The Woodlands Secondary School | In-Person | Dec 12–13, 2026 | All | Unknown | <a href="https://hack-peel.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 15 |
 | SpyHack | Manchester Intelligence Society | Nancy Rothwell Building | In-Person | Dec 12, 2026 | All | Unknown | <a href="https://spyhack-mis.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Algosoup FDE Hackathon | Algosoup | Corgi Cafe | In-Person | Dec 13, 2026 | All | Unknown | <a href="https://algosoup-fde-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 3 |
