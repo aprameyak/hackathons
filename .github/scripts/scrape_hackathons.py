@@ -309,9 +309,9 @@ def scrape_devpost() -> list:
 def scrape_devfolio() -> list:
     results = []
     try:
-        resp = requests.get(
-            'https://devfolio.co/api/search/hackathons',
-            params={'status': 'upcoming', 'limit': 48},
+        resp = requests.post(
+            'https://api.devfolio.co/api/search/hackathons',
+            json={'type': 'application_open', 'from': 0, 'size': 48},
             timeout=REQUEST_TIMEOUT,
             headers={
                 'User-Agent': 'Mozilla/5.0 (compatible; hackathon-scraper/1.0)',
@@ -324,7 +324,7 @@ def scrape_devfolio() -> list:
         print(f'Devfolio: fetch error — {e}')
         return results
 
-    hackathons = data if isinstance(data, list) else data.get('hackathons', []) or data.get('results', [])
+    hackathons = [x.get('_source', {}) for x in data.get('hits', {}).get('hits', [])]
 
     for h in hackathons:
         try:
@@ -334,9 +334,9 @@ def scrape_devfolio() -> list:
             name = name.strip()
 
             slug = h.get('slug', '') or h.get('id', '')
-            url = h.get('url', '') or (f'https://devfolio.co/hackathons/{slug}' if slug else '')
+            url = h.get('url', '') or (f'https://{slug}.devfolio.co' if slug else '')
 
-            location = h.get('location', '') or 'Virtual'
+            location = h.get('location', '') or h.get('city', '') or ('Virtual' if h.get('is_online') else 'Unknown')
             if not location or location.lower() in ('online', 'virtual', ''):
                 location = 'Virtual'
                 mode = 'Virtual'
@@ -486,10 +486,7 @@ def scrape_hackclub() -> list:
     return deduped
 
 
-COMPETITOR_REPOS = [
-    'https://raw.githubusercontent.com/Lucasgarciamdz/hackathons/main/README.md',
-    'https://raw.githubusercontent.com/japrogramer/awesome-hackathons/master/README.md',
-]
+COMPETITOR_REPOS = []
 
 
 def parse_markdown_table(text: str) -> list:
