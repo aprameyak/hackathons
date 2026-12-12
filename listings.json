@@ -8544,6 +8544,18 @@
     "date_added": "2026-12-11"
   },
   {
+    "name": "Moss Inference Hackathon (Bengaluru Edition)",
+    "organizer": "Moss",
+    "location": "OJone Building, Bengaluru. ",
+    "mode": "In-Person",
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-19",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://moss-inference-hackathon-blb.devpost.com/",
+    "date_added": "2026-12-12"
+  },
+  {
     "name": "HackStorm 3.0: Sense, Think and Act",
     "organizer": "HackStorm",
     "location": "San Francisco, California, USA",
