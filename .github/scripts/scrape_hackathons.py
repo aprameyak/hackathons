@@ -98,7 +98,7 @@ def scrape_mlh() -> list:
     seasons = ['2027', '2026']
 
     for season in seasons:
-        url = f'https://mlh.io/seasons/{season}/events'
+        url = f'https://mlh.com/seasons/{season}/events'
         try:
             resp = requests.get(
                 url,
@@ -112,39 +112,37 @@ def scrape_mlh() -> list:
 
         soup = BeautifulSoup(resp.text, 'html.parser')
 
-        cards = soup.select('div.event, a.event, .event-wrapper')
-        if not cards:
-            cards = soup.select('[class*="event"]')
-
-        for card in cards:
+        for card in soup.select('a[itemtype="https://schema.org/Event"]'):
             try:
-                name_el = card.select_one('h3, h2, .event-name, [class*="name"]')
+                name_el = card.select_one('h4, h3, h2')
                 name = name_el.get_text(strip=True) if name_el else ''
                 if not name:
                     continue
 
-                link_el = card if card.name == 'a' else card.select_one('a')
-                href = link_el.get('href', '') if link_el else ''
+                href = card.get('href', '')
                 if href and not href.startswith('http'):
-                    href = 'https://mlh.io' + href
+                    href = 'https://mlh.com' + href
 
-                loc_el = card.select_one('.event-location, [class*="location"], [class*="city"]')
-                location = loc_el.get_text(strip=True) if loc_el else 'Unknown'
+                def meta(prop):
+                    el = card.select_one(f'meta[itemprop="{prop}"]')
+                    return el.get('content', '') if el else ''
 
-                mode = 'In-Person'
-                mode_el = card.select_one('[class*="hybrid"], [class*="virtual"], [class*="online"], [class*="mode"]')
-                if mode_el:
-                    badge_text = mode_el.get_text(strip=True).lower()
-                    if 'hybrid' in badge_text:
-                        mode = 'Hybrid'
-                    elif 'virtual' in badge_text or 'online' in badge_text:
-                        mode = 'Virtual'
+                city = meta('addressLocality')
+                region = meta('addressRegion')
+                country = meta('addressCountry')
+                location = ', '.join(x for x in (city, region, country) if x) or 'Unknown'
 
-                date_el = card.select_one('.event-date, [class*="date"], time')
-                date_text = date_el.get_text(strip=True) if date_el else ''
-                start_date, end_date = _parse_devpost_dates(date_text)
-                start_date = start_date or ''
-                end_date = end_date or start_date
+                attendance = meta('eventAttendanceMode')
+                if 'Online' in attendance:
+                    mode = 'Virtual'
+                    location = 'Virtual'
+                elif 'Mixed' in attendance:
+                    mode = 'Hybrid'
+                else:
+                    mode = 'In-Person'
+
+                start_date = meta('startDate')[:10]
+                end_date = meta('endDate')[:10] or start_date
 
                 results.append({
                     'name': name,
@@ -157,7 +155,6 @@ def scrape_mlh() -> list:
                     'prize_pool': 'Unknown',
                     'url': href,
                     'date_added': TODAY,
-                    '_raw_date': date_text,
                     '_source': f'mlh-{season}',
                 })
             except Exception as e:
