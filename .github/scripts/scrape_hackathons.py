@@ -486,89 +486,6 @@ def scrape_hackclub() -> list:
     return deduped
 
 
-COMPETITOR_REPOS = []
-
-
-def parse_markdown_table(text: str) -> list:
-    results = []
-    in_table = False
-    header_seen = False
-
-    for line in text.splitlines():
-        line = line.strip()
-        if not line.startswith('|'):
-            in_table = False
-            header_seen = False
-            continue
-
-        if re.match(r'\|[-| :]+\|', line):
-            in_table = True
-            header_seen = True
-            continue
-
-        if in_table and header_seen and line.startswith('|'):
-            cells = [c.strip() for c in line.strip('|').split('|')]
-            if not cells:
-                continue
-            first_cell = cells[0]
-
-            link_match = re.search(r'\[([^\]]+)\]\((https?://[^)]+)\)', first_cell)
-            if link_match:
-                name = link_match.group(1).strip()
-                url = link_match.group(2).strip()
-            else:
-                name = re.sub(r'\*+', '', first_cell).strip()
-                url = ''
-                for cell in cells:
-                    m = re.search(r'https?://[^\s\)]+', cell)
-                    if m:
-                        url = m.group(0)
-                        break
-
-            if not name or len(name) < 3:
-                continue
-
-            results.append({
-                'name': name,
-                'url': url,
-            })
-
-    return results
-
-
-def scrape_competitor_repos() -> list:
-    results = []
-    for repo_url in COMPETITOR_REPOS:
-        try:
-            resp = requests.get(
-                repo_url,
-                timeout=REQUEST_TIMEOUT,
-                headers={'User-Agent': 'Mozilla/5.0 (compatible; hackathon-scraper/1.0)'},
-            )
-            resp.raise_for_status()
-            parsed = parse_markdown_table(resp.text)
-            for item in parsed:
-                results.append({
-                    'name': item['name'],
-                    'organizer': 'Unknown',
-                    'location': 'Unknown',
-                    'mode': 'In-Person',
-                    'start_date': '',
-                    'end_date': '',
-                    'open_to': 'All',
-                    'prize_pool': 'Unknown',
-                    'url': item['url'],
-                    'date_added': TODAY,
-                    '_source': 'competitor-repo',
-                })
-            print(f'Competitor repo {repo_url}: {len(parsed)} entries')
-            time.sleep(REQUEST_DELAY)
-        except Exception as e:
-            print(f'Competitor repo error ({repo_url}): {e}')
-
-    return results
-
-
 def scrape_known() -> list:
     if not KNOWN_FILE.exists():
         return []
@@ -614,7 +531,6 @@ def main():
     candidates.extend(scrape_devpost())
     candidates.extend(scrape_devfolio())
     candidates.extend(scrape_hackclub())
-    candidates.extend(scrape_competitor_repos())
 
     print(f'\nTotal raw candidates: {len(candidates)}')
 
