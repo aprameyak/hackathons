@@ -8986,5 +8986,17 @@
     "prize_pool": "Unknown",
     "url": "https://diversion2k27.devfolio.co",
     "date_added": "2026-12-12"
+  },
+  {
+    "name": "Touch Some Grass",
+    "organizer": "Unknown",
+    "location": "Chennai, Tamil Nadu, India",
+    "mode": "In-Person",
+    "start_date": "2027-03-28",
+    "end_date": "2027-03-30",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://touch-some-grass.devfolio.co",
+    "date_added": "2026-12-12"
   }
 ]
