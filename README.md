@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->745 hackathons tracked<!-- /STATS -->
+<!-- STATS -->746 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -85,6 +85,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | HackVA | HackVA Team | Northern Virginia Community College | In-Person | Feb 5–7, 2027 | All | Unknown | <a href="https://hackva27.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
 | Columbia DevFest 2027 | Application Development Initiative (ADI) | Columbia University | In-Person | Feb 6–7, 2027 | All | Unknown | <a href="https://columbia-devfest-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
 | Decisions Modeling for Greater Philadelphia | Pennovation Works | Pennovation Works | In-Person | Feb 6, 2027 | All | $100 | <a href="https://tbd-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
+| HackTU 8.0 | Unknown | Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India | In-Person | Feb 6–7, 2027 | All | Unknown | <a href="https://hacktu-8.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Stevens QuackHacks 2027 | Stevens Women in Computer Science | SIT - Babbio Building | In-Person | Feb 6–7, 2027 | All | Unknown | <a href="https://stevens-quackhacks-27.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Minefesto 2K27 | Unknown | Kolkata, West Bengal, India | In-Person | Feb 13–14, 2027 | All | Unknown | <a href="https://minefesto2k27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | TreeHacks | Stanford University | Stanford, CA | In-Person | Feb 14–16, 2027 | College | Unknown | <a href="https://treehacks.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
