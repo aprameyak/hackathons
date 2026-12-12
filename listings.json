@@ -8914,5 +8914,17 @@
     "prize_pool": "Unknown",
     "url": "https://treehacks.com",
     "date_added": "2026-09-03"
+  },
+  {
+    "name": "doubleSlash 5.0",
+    "organizer": "Unknown",
+    "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
+    "mode": "In-Person",
+    "start_date": "2027-02-27",
+    "end_date": "2027-02-28",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://doubleslash5.devfolio.co",
+    "date_added": "2026-12-12"
   }
 ]
