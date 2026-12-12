@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->748 hackathons tracked<!-- /STATS -->
+<!-- STATS -->749 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -92,6 +92,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | TreeHacks | Stanford University | Stanford, CA | In-Person | Feb 14–16, 2027 | College | Unknown | <a href="https://treehacks.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 3 |
 | HACK2027 | Unknown | Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu, India | In-Person | Feb 18–19, 2027 | All | Unknown | <a href="https://hack2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | doubleSlash 5.0 | Unknown | School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India | In-Person | Feb 27–28, 2027 | All | Unknown | <a href="https://doubleslash5.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
+| Diversion 2k27 | Unknown | IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India | In-Person | Mar 6–7, 2027 | All | Unknown | <a href="https://diversion2k27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Almaden Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://almadenhacks.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 3 |
 | Beacon Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://beaconhacks.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 28 |
 | checkpoint 1 — games for good | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://checkpointhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |

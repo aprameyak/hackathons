@@ -8974,5 +8974,17 @@
     "prize_pool": "Unknown",
     "url": "https://doubleslash5.devfolio.co",
     "date_added": "2026-12-12"
+  },
+  {
+    "name": "Diversion 2k27",
+    "organizer": "Unknown",
+    "location": "IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India",
+    "mode": "In-Person",
+    "start_date": "2027-03-06",
+    "end_date": "2027-03-07",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://diversion2k27.devfolio.co",
+    "date_added": "2026-12-12"
   }
 ]
