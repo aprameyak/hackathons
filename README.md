@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->735 hackathons tracked<!-- /STATS -->
+<!-- STATS -->736 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -60,6 +60,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | United Hacks V8 | Hack United | Virtual | Virtual | Jan 8–10, 2027 | All | $18,700 | <a href="https://unitedhacksv8.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | Haxiom Winter Hackathon | Haxiom | Redmond, WA, USA | In-Person | Jan 9–10, 2027 | All | Unknown | <a href="https://haxiom-winter-hackathon-32368.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Students in AI Build Challenge | Students in AI | Virtual | Virtual | Jan 9 – Feb 1, 2027 | All | Unknown | <a href="https://students-in-ai-build-challenge.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
+| Winter of Code 6.0 | Unknown | Unknown | In-Person | Jan 9–19, 2027 | All | Unknown | <a href="https://woc6.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | AI-Agentathon | Students in AI | Sri Eshwar College of Engineering | In-Person | Jan 12–18, 2027 | All | $375 | <a href="https://ai-agentathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Moss Inference Hackathon (Bengaluru Edition) | Moss | OJone Building, Bengaluru. | In-Person | Jan 13–19, 2027 | All | Unknown | <a href="https://moss-inference-hackathon-blb.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | HackStorm 3.0: Sense, Think and Act | HackStorm | San Francisco, California, USA | In-Person | Jan 15–17, 2027 | All | $5,200 | <a href="https://hackstorm3.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
