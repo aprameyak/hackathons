@@ -8244,6 +8244,18 @@
     "date_added": "2026-12-03"
   },
   {
+    "name": "NeuroAI Hackathon",
+    "organizer": "NeuroAI Initiative",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-27",
+    "open_to": "All",
+    "prize_pool": "$50",
+    "url": "https://neuroai-hackathon.devpost.com/",
+    "date_added": "2026-12-12"
+  },
+  {
     "name": "Syntax Hacks 2026",
     "organizer": "Syntax Hacks Team",
     "location": "Virtual",
