@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->736 hackathons tracked<!-- /STATS -->
+<!-- STATS -->737 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -66,6 +66,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | HackStorm 3.0: Sense, Think and Act | HackStorm | San Francisco, California, USA | In-Person | Jan 15–17, 2027 | All | $5,200 | <a href="https://hackstorm3.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | Innovation AI | Butt Networks | Virtual | Virtual | Jan 15–22, 2027 | All | Unknown | <a href="https://innovation-ai.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | DragonHacks 2027: Fire and Ice | Drexel IEEE | Bossone Research Ctr - Drexel University | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://dragonhacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| GOA BUILDATHON 27 | Unknown | Goa, India | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://goa-buildathon.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | nwHacks 2027 | nwPlus | UBC LSI Life Sciences Institute | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://nwhacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 | Hoya Hacks 2027 | Hoya Hacks | Healey Family Student Center | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hoya-hacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
 | Hack Nexus 2027 | Unknown | Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India | In-Person | Jan 24, 2027 | All | $100 | <a href="https://hack-nexus.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
