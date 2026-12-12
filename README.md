@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->724 hackathons tracked<!-- /STATS -->
+<!-- STATS -->725 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -15,8 +15,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | STEM For Tomorrow | GlobalInnovationLeague | Virtual | Virtual | Nov 30 – Dec 12, 2026 | All | Unknown | <a href="https://stem-for-tomorrow.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 28 |
 | 305 CodeFest Edition December 2026 — 305Hackathons.vercel.app | COLORSTACKatFIU | Virtual | Virtual | Dec 1–31, 2026 | All | Unknown | <a href="https://305codefestdec2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | HackTheFashion Global'26 | AI SKILLS LAB KIET | Virtual | Virtual | Dec 1, 2026 – Jan 15, 2027 | All | $10,000 | <a href="https://hackthefashion-global-26.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| FRONTIER//26 | LoveHack | Virtual | Virtual | Dec 4–11, 2026 | All | Unknown | 🔒 | Nov 14 |
-| Open Sourcery F26 Showcase | Open Sourcery | University of Maryland – Iribe Center | In-Person | Dec 4–11, 2026 | All | Unknown | <a href="https://open-sourcery-f26-showcase.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | BUILD 4 ALL | CS4ALL | Virtual | Virtual | Dec 5–12, 2026 | All | Unknown | <a href="https://build4all.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 14 |
 | Westlake_Chaparrals_Hack | Westlake High School | Virtual | Virtual | Dec 5–12, 2026 | All | Unknown | <a href="https://chaparrals.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 1 |
 | Hackstead: Winterfest | Hackstead | Virtual | Virtual | Dec 6–20, 2026 | All | $430 | <a href="https://hackstead.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
@@ -30,6 +28,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | bitsxlaMarató 2026 | Hackers@UPC | FIB(Facultat d'Informàtica de Barcelona) | In-Person | Dec 11–13, 2026 | All | Unknown | <a href="https://bitsxlamarato-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | AI Sprouts Winter Hackathon | AI Sprouts | Virtual | Virtual | Dec 12, 2026 | All | $100 | <a href="https://ai-sprouts-winter-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 7 |
 | hack::peel 2026 | Absolute Robotics #4308 | The Woodlands Secondary School | In-Person | Dec 12–13, 2026 | All | Unknown | <a href="https://hack-peel.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 15 |
+| SpyHack | Manchester Intelligence Society | Nancy Rothwell Building | In-Person | Dec 12, 2026 | All | Unknown | <a href="https://spyhack-mis.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Algosoup FDE Hackathon | Algosoup | Corgi Cafe | In-Person | Dec 13, 2026 | All | Unknown | <a href="https://algosoup-fde-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 3 |
 | Syntax Hacks 2026 | Syntax Hacks Team | Virtual | Virtual | Dec 14, 2026 – Jan 17, 2027 | All | Unknown | <a href="https://syntax-hacks-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | TechFiesta'27 | Pune Institute of Computer Technology | Virtual | Virtual | Dec 15–20, 2026 | All | Unknown | <a href="https://techfiesta-27.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
@@ -103,6 +102,8 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | northstar | northstar* | DCTRL | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://northstar.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | VassarHacks 2026 | VC++ | Virtual | Virtual | Dec 5, 2026 | All | $350 | <a href="https://vassarhacks-2026.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
 | SpaceXAI x WiCS x Pava Center Hackathon: Idea to Startup | Women in CS (WiCS) at Johns Hopkins | Pava Center, Johns Hopkins University | In-Person | Dec 5, 2026 | All | Unknown | <a href="https://wics-pava-idea-to-startup.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
+| FRONTIER//26 | LoveHack | Virtual | Virtual | Dec 4–11, 2026 | All | Unknown | 🔒 | Nov 14 |
+| Open Sourcery F26 Showcase | Open Sourcery | University of Maryland – Iribe Center | In-Person | Dec 4–11, 2026 | All | Unknown | <a href="https://open-sourcery-f26-showcase.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | Women's Health Research Acceleration Challenge | Nucleate | Yale Labs | In-Person | Dec 4–6, 2026 | All | $1,000 | <a href="https://whrac.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Zyrelyx Global AI Hackathon | Zyrelyx | Virtual | Virtual | Dec 1–7, 2026 | All | $15,000 | <a href="https://zyrelyx-global-ai-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | EAS5440 Technology Innovation & Entrepreneurship (Fall 2026) | University of Penn | Virtual | Virtual | Nov 30 – Dec 5, 2026 | All | Unknown | 🔒 | Nov 23 |

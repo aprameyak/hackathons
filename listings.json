@@ -8208,6 +8208,18 @@
     "date_added": "2026-12-07"
   },
   {
+    "name": "SpyHack",
+    "organizer": "Manchester Intelligence Society",
+    "location": "Nancy Rothwell Building",
+    "mode": "In-Person",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://spyhack-mis.devpost.com/",
+    "date_added": "2026-12-12"
+  },
+  {
     "name": "Algosoup FDE Hackathon",
     "organizer": "Algosoup",
     "location": "Corgi Cafe",
