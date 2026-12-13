@@ -8628,6 +8628,18 @@
     "date_added": "2026-12-12"
   },
   {
+    "name": "DeltaHacks",
+    "organizer": "MLH",
+    "location": "Hamilton, Ontario, CA",
+    "mode": "In-Person",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "open_to": "College",
+    "prize_pool": "Unknown",
+    "url": "https://www.deltahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeltaHacks",
+    "date_added": "2026-12-13"
+  },
+  {
     "name": "AI-Agentathon",
     "organizer": "Students in AI",
     "location": "Sri Eshwar College of Engineering",
