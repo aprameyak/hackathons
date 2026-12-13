@@ -35,7 +35,9 @@ jobs:
 
       - name: Scrape hackathon sources
         timeout-minutes: 30
-        run: python3 .github/scripts/scrape_hackathons.py
+        run: |
+          set -o pipefail
+          python3 .github/scripts/scrape_hackathons.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
 
       - name: Validate listings
         run: python3 .github/scripts/validate_listings.py
@@ -51,3 +53,7 @@ jobs:
           if [ -n "$(git log origin/main..HEAD 2>/dev/null)" ]; then
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+
+      - name: Scrape health
+        if: always()
+        run: python3 .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
