@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->764 hackathons tracked<!-- /STATS -->
+<!-- STATS -->765 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -87,6 +87,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Innerve 11.0 | Unknown | Army Institute of Technology, Alandi Road, Dighi, Pune, Maharashtra, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://innerve-11.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | H.A.R.D. Hack 2027 | HKN (Eta Kappa Nu) | University of California - Jacobs Hall | In-Person | Jan 30–31, 2027 | All | $300 | <a href="https://h-a-r-d-hack-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 28 |
 | Makeathon 9.0 | Unknown | Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India | In-Person | Jan 30–31, 2027 | All | Unknown | <a href="https://makeathon-9.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
+| Makeathon 9.0 | MLH | Patiala, Punjab, IN | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://makeathon9.mlsctiet.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Makeathon+9.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | NSH @RPI 2027 | NSBE-SHPE RPI | RPI DCC | In-Person | Jan 30–31, 2027 | All | $3,600 | <a href="https://nsh-rpi-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Texus 2027 | Unknown | Chennai, Tamil Nadu, India | In-Person | Jan 31, 2027 | All | Unknown | <a href="https://texus27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | HackTitan | IWU | Virtual | Virtual | Feb 2–4, 2027 | All | $10,000 | <a href="https://hacktitan.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
