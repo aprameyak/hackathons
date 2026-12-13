@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->756 hackathons tracked<!-- /STATS -->
+<!-- STATS -->757 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -69,6 +69,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | DataHacks | MLH | La Jolla, California, US | In-Person | Jan 16–17, 2027 | College | Unknown | <a href="https://datahacks.ds3ucsd.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DataHacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | DragonHacks 2027: Fire and Ice | Drexel IEEE | Bossone Research Ctr - Drexel University | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://dragonhacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | GOA BUILDATHON 27 | Unknown | Goa, India | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://goa-buildathon.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
+| McHacks 14 | MLH | Montreal, Quebec, CA | In-Person | Jan 16–17, 2027 | College | Unknown | <a href="https://mchacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=McHacks+14" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | nwHacks 2027 | nwPlus | UBC LSI Life Sciences Institute | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://nwhacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 | PeakHacks 2027 | Unknown | Hamirpur, Himachal Pradesh, India | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://peakhacks-2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | HACK 6.0 | Unknown | NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hack-1736.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
