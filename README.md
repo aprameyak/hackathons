@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->751 hackathons tracked<!-- /STATS -->
+<!-- STATS -->752 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -53,6 +53,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | <a href="https://checkpoint-1.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | DeFy'27 | VIT Chennai | VIT Chennai | In-Person | Jan 8–10, 2027 | All | Unknown | <a href="https://defy-27.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 7 |
 | Hack Canada 2027 | MLH | Toronto, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | <a href="https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
+| SheHacks+ 11 | MLH | London, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | <a href="https://www.shehacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SheHacks%2B+11" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | United Hacks V8 | Hack United | Virtual | Virtual | Jan 8–10, 2027 | All | $18,700 | <a href="https://unitedhacksv8.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | Haxiom Winter Hackathon | Haxiom | Redmond, WA, USA | In-Person | Jan 9–10, 2027 | All | Unknown | <a href="https://haxiom-winter-hackathon-32368.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Students in AI Build Challenge | Students in AI | Virtual | Virtual | Jan 9 – Feb 1, 2027 | All | Unknown | <a href="https://students-in-ai-build-challenge.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
