@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->753 hackathons tracked<!-- /STATS -->
+<!-- STATS -->754 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -64,6 +64,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | HackStorm 3.0: Sense, Think and Act | HackStorm | San Francisco, California, USA | In-Person | Jan 15–17, 2027 | All | $5,200 | <a href="https://hackstorm3.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | Innovation AI | Butt Networks | Virtual | Virtual | Jan 15–22, 2027 | All | Unknown | <a href="https://innovation-ai.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | Techacks 5.0 | Unknown | Chitkara University, Rajpura, Punjab, India | In-Person | Jan 15–16, 2027 | All | Unknown | <a href="https://techacks05.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
+| Techacks 5.0 | MLH | Rajpura, Punjab, IN | In-Person | Jan 15–16, 2027 | College | Unknown | <a href="https://techacks.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Techacks+5.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | DragonHacks 2027: Fire and Ice | Drexel IEEE | Bossone Research Ctr - Drexel University | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://dragonhacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | GOA BUILDATHON 27 | Unknown | Goa, India | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://goa-buildathon.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | nwHacks 2027 | nwPlus | UBC LSI Life Sciences Institute | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://nwhacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
