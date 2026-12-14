@@ -21,6 +21,8 @@ def validate_entry(entry: dict) -> list:
                   'end_date', 'open_to', 'prize_pool', 'url', 'date_added']:
         if field not in entry:
             violations.append(f'missing required field: {field}')
+        elif field in ('name', 'organizer', 'mode') and not str(entry.get(field) or '').strip():
+            violations.append(f'empty required field: {field}')
 
     mode = entry.get('mode', '')
     if mode and mode not in VALID_MODES:
