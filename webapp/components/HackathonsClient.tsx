@@ -166,18 +166,21 @@ export default function HackathonsClient({ data }: { data: ListingsData }) {
             className="w-full max-w-md rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm shadow-sm placeholder-gray-400 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
           />
 
-          <select
-            value={modeFilter}
-            onChange={(e) => setModeFilter(e.target.value)}
-            className="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm shadow-sm text-gray-700 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
-          >
-            <option value="">All modes</option>
-            {MODES.map((m) => (
-              <option key={m} value={m}>
-                {m}
-              </option>
+          <div className="inline-flex rounded-lg border border-gray-300 bg-white shadow-sm" role="group" aria-label="Filter by mode">
+            {['', ...MODES].map((m) => (
+              <button
+                key={m || 'all'}
+                type="button"
+                aria-pressed={modeFilter === m}
+                onClick={() => setModeFilter(m)}
+                className={`px-3 py-2 text-sm first:rounded-l-lg last:rounded-r-lg ${
+                  modeFilter === m ? 'bg-blue-600 text-white' : 'text-gray-700 hover:bg-gray-50'
+                }`}
+              >
+                {m || 'All'}
+              </button>
             ))}
-          </select>
+          </div>
 
           <select
             value={openToFilter}
