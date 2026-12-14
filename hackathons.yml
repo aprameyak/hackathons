@@ -453,3 +453,17 @@ hackathons:
     location: Washington, DC
     mode: In-Person
     open_to: All
+
+  - name: Diversion 2k27
+    organizer: Unknown
+    url: https://diversion2k27.devfolio.co
+    location: IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India
+    mode: In-Person
+    open_to: All
+
+  - name: Touch Some Grass
+    organizer: Unknown
+    url: https://touch-some-grass.devfolio.co
+    location: Chennai, Tamil Nadu, India
+    mode: In-Person
+    open_to: All
