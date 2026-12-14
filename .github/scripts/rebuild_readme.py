@@ -38,12 +38,12 @@ def format_dates(start: str, end: str) -> str:
         return f'{start} – {end}'
 
 
-def apply_btn(url: str) -> str:
+def apply_btn(url: str, name: str = '') -> str:
     if not url:
         return '🔒'
     return (
         f'<a href="{url}" target="_blank" rel="noopener noreferrer">'
-        f'<img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply">'
+        f'<img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to {cell(name) if name else "hackathon"}">'
         f'</a>'
     )
 
@@ -69,7 +69,7 @@ def format_row(entry: dict) -> str:
     prize = cell(entry.get('prize_pool', 'Unknown'))
     url = entry.get('url', '').strip()
     date_added = format_date(entry.get('date_added', ''))
-    btn = apply_btn(url)
+    btn = apply_btn(url, name)
     return f'| {name} | {organizer} | {location} | {mode} | {dates_str} | {open_to} | {prize} | {btn} | {date_added} |'
 
 
