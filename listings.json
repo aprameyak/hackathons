@@ -612,18 +612,6 @@
     "date_added": "2026-09-03"
   },
   {
-    "name": "DeltaHacks",
-    "organizer": "McMaster University",
-    "location": "Hamilton, ON",
-    "mode": "In-Person",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "College",
-    "prize_pool": "Unknown",
-    "url": "",
-    "date_added": "2026-09-03"
-  },
-  {
     "name": "ETHGlobal NYC",
     "organizer": "ETHGlobal",
     "location": "New York, NY",
@@ -828,42 +816,6 @@
     "date_added": "2026-09-03"
   },
   {
-    "name": "Dublin hacx",
-    "organizer": "Hack Club",
-    "location": "Virtual",
-    "mode": "Virtual",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "High School",
-    "prize_pool": "Unknown",
-    "url": "https://www.dublinhacx.com/",
-    "date_added": "2026-09-03"
-  },
-  {
-    "name": "Banana Hacks",
-    "organizer": "Hack Club",
-    "location": "Virtual",
-    "mode": "Virtual",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "High School",
-    "prize_pool": "Unknown",
-    "url": "https://www.bananahacks.tech",
-    "date_added": "2026-09-03"
-  },
-  {
-    "name": "Hyphen-Hacks",
-    "organizer": "Hack Club",
-    "location": "Virtual",
-    "mode": "Virtual",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "High School",
-    "prize_pool": "Unknown",
-    "url": "https://www.hyphen-hacks.com/",
-    "date_added": "2026-09-03"
-  },
-  {
     "name": "hackPHS",
     "organizer": "Hack Club",
     "location": "Virtual",
@@ -885,18 +837,6 @@
     "open_to": "High School",
     "prize_pool": "Unknown",
     "url": "https://www.sierrahacks.tech/",
-    "date_added": "2026-09-03"
-  },
-  {
-    "name": "804 Hacks",
-    "organizer": "Hack Club",
-    "location": "Virtual",
-    "mode": "Virtual",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "High School",
-    "prize_pool": "Unknown",
-    "url": "https://www.804hacks.org/",
     "date_added": "2026-09-03"
   },
   {
@@ -2004,18 +1944,6 @@
     "date_added": "2026-09-10"
   },
   {
-    "name": "ONHacks",
-    "organizer": "Hack Club",
-    "location": "Virtual",
-    "mode": "Virtual",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "High School",
-    "prize_pool": "Unknown",
-    "url": "",
-    "date_added": "2026-09-10"
-  },
-  {
     "name": "VNU '26 - Connect The Dots",
     "organizer": "Hack Club",
     "location": "Virtual",
@@ -2025,18 +1953,6 @@
     "open_to": "High School",
     "prize_pool": "Unknown",
     "url": "https://vnuhack.com/",
-    "date_added": "2026-09-15"
-  },
-  {
-    "name": "Blank Page",
-    "organizer": "Hack Club",
-    "location": "Virtual",
-    "mode": "Virtual",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "High School",
-    "prize_pool": "Unknown",
-    "url": "https://blankpagehacks.com",
     "date_added": "2026-09-15"
   },
   {
@@ -2220,18 +2136,6 @@
     "date_added": "2026-11-10"
   },
   {
-    "name": "checkpoint 1 \u2014 games for good",
-    "organizer": "Hack Club",
-    "location": "Virtual",
-    "mode": "Virtual",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "High School",
-    "prize_pool": "Unknown",
-    "url": "https://checkpointhacks.org/",
-    "date_added": "2026-11-10"
-  },
-  {
     "name": "checkpoint journeys \u2014 hanoi",
     "organizer": "Hack Club",
     "location": "Virtual",
@@ -2278,18 +2182,6 @@
     "prize_pool": "Unknown",
     "url": "https://www.hacktherex.com/",
     "date_added": "2026-11-17"
-  },
-  {
-    "name": "Syntax Hacks 2026",
-    "organizer": "Hack Club",
-    "location": "Virtual",
-    "mode": "Virtual",
-    "start_date": "",
-    "end_date": "",
-    "open_to": "High School",
-    "prize_pool": "Unknown",
-    "url": "https://www.syntaxhacks.org",
-    "date_added": "2026-12-04"
   },
   {
     "name": "NextGen STEM Hackathon",
@@ -8725,18 +8617,6 @@
   },
   {
     "name": "Techacks 5.0",
-    "organizer": "Unknown",
-    "location": "Chitkara University, Rajpura, Punjab, India",
-    "mode": "In-Person",
-    "start_date": "2027-01-15",
-    "end_date": "2027-01-16",
-    "open_to": "All",
-    "prize_pool": "Unknown",
-    "url": "https://techacks05.devfolio.co",
-    "date_added": "2026-12-12"
-  },
-  {
-    "name": "Techacks 5.0",
     "organizer": "MLH",
     "location": "Rajpura, Punjab, IN",
     "mode": "In-Person",
@@ -9022,18 +8902,6 @@
     "prize_pool": "$300",
     "url": "https://h-a-r-d-hack-2027.devpost.com/",
     "date_added": "2026-11-28"
-  },
-  {
-    "name": "Makeathon 9.0",
-    "organizer": "Unknown",
-    "location": "Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India",
-    "mode": "In-Person",
-    "start_date": "2027-01-30",
-    "end_date": "2027-01-31",
-    "open_to": "All",
-    "prize_pool": "Unknown",
-    "url": "https://makeathon-9.devfolio.co",
-    "date_added": "2026-12-12"
   },
   {
     "name": "Makeathon 9.0",
