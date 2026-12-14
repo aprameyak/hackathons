@@ -60,6 +60,26 @@ def validate_entry(entry: dict) -> list:
     return [(name, v) for v in violations]
 
 
+def validate_duplicate_names(listings: list) -> list:
+    seen = {}
+    violations = []
+    for entry in listings:
+        name = str(entry.get('name') or '').strip().lower()
+        if not name:
+            continue
+        start = str(entry.get('start_date') or '').strip()
+        for other in seen.get(name, []):
+            other_start = str(other.get('start_date') or '').strip()
+            if not start or not other_start or start == other_start:
+                violations.append((
+                    entry.get('name', ''),
+                    f'duplicate name also used by {other.get("name")!r}',
+                ))
+                break
+        seen.setdefault(name, []).append(entry)
+    return violations
+
+
 def validate_duplicate_urls(listings: list) -> list:
     seen = {}
     violations = []
@@ -91,6 +111,7 @@ def main():
     for entry in listings:
         all_violations.extend(validate_entry(entry))
     all_violations.extend(validate_duplicate_urls(listings))
+    all_violations.extend(validate_duplicate_names(listings))
 
     print(f'Validated {len(listings)} listing(s)')
     if all_violations:
