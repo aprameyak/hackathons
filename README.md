@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->764 hackathons tracked<!-- /STATS -->
+<!-- STATS -->765 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -83,6 +83,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hack Nexus 2027 | Unknown | Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India | In-Person | Jan 24, 2027 | All | $100 | <a href="https://hack-nexus.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Nexus 2027"></a> | Dec 12 |
 | SunnyHacks Jan 2027 | SunnyHacks | Virtual | Virtual | Jan 25 – Feb 1, 2027 | All | Unknown | <a href="https://sunnyhacks-jan-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to SunnyHacks Jan 2027"></a> | Nov 29 |
 | ElleHacks | MLH | North York, Ontario, CA | In-Person | Jan 29–31, 2027 | College | Unknown | <a href="https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ElleHacks"></a> | Dec 13 |
+| HackCelerate'27 | Unknown | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://hackcelerate27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackCelerate'27"></a> | Dec 14 |
 | HackHive | MLH | Oshawa, Ontario, CA | In-Person | Jan 29–31, 2027 | College | Unknown | <a href="https://www.hackhive.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackHive" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackHive"></a> | Dec 13 |
 | Innerve 11.0 | Unknown | Army Institute of Technology, Alandi Road, Dighi, Pune, Maharashtra, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://innerve-11.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Innerve 11.0"></a> | Dec 12 |
 | Code for Change | MLH | Gainesville, Florida, US | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://code-4-change.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Code+for+Change" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Code for Change"></a> | Dec 13 |
