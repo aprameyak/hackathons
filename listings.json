@@ -8916,6 +8916,18 @@
     "date_added": "2026-12-14"
   },
   {
+    "name": "Build for Illinois 2027",
+    "organizer": "School of Information Sciences",
+    "location": "iSchool Hub, 4th Floor",
+    "mode": "In-Person",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-31",
+    "open_to": "All",
+    "prize_pool": "$2,500",
+    "url": "https://build-for-illinois-2027.devpost.com/",
+    "date_added": "2026-12-15"
+  },
+  {
     "name": "NSH @RPI 2027",
     "organizer": "NSBE-SHPE RPI",
     "location": "RPI DCC ",
