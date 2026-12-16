@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->774 hackathons tracked<!-- /STATS -->
+<!-- STATS -->775 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -98,6 +98,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | LeedsHack 2027 | MLH | Leeds, West Yorkshire, GB | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://leedshack.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=LeedsHack+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to LeedsHack 2027"></a> | Dec 13 |
 | Makeathon 9.0 | MLH | Patiala, Punjab, IN | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://makeathon9.mlsctiet.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Makeathon+9.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Makeathon 9.0"></a> | Dec 13 |
 | NSH @RPI 2027 | NSBE-SHPE RPI | RPI DCC | In-Person | Jan 30–31, 2027 | All | $3,600 | 🔒 | Nov 24 |
+| RoseHack | MLH | Riverside, California, US | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://rosehackucr.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=RoseHack" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to RoseHack"></a> | Dec 16 |
 | TAMUhack 2027 | MLH | College Station, TX, US | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://th27.tamuhack.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TAMUhack+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TAMUhack 2027"></a> | Dec 13 |
 | Texus 2027 | Unknown | Chennai, Tamil Nadu, India | In-Person | Jan 31, 2027 | All | Unknown | <a href="https://texus27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Texus 2027"></a> | Dec 12 |
 | HackTitan | IWU | Virtual | Virtual | Feb 2–4, 2027 | All | $10,000 | 🔒 | Nov 30 |
