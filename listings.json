@@ -8544,6 +8544,18 @@
     "date_added": "2026-12-13"
   },
   {
+    "name": "LyfeHacks 2027",
+    "organizer": "Nerds Room Singapore",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://lyfehacks.devpost.com/",
+    "date_added": "2026-12-16"
+  },
+  {
     "name": "Haxiom Winter Hackathon",
     "organizer": "Haxiom",
     "location": "Redmond, WA, USA",

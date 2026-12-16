@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->772 hackathons tracked<!-- /STATS -->
+<!-- STATS -->773 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -54,6 +54,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | 🔒 | Nov 21 |
 | DeFy'27 | VIT Chennai | VIT Chennai | In-Person | Jan 8–10, 2027 | All | Unknown | 🔒 | Dec 7 |
 | Hack Canada 2027 | MLH | Toronto, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | <a href="https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Canada 2027"></a> | Dec 13 |
+| LyfeHacks 2027 | Nerds Room Singapore | Virtual | Virtual | Jan 8–10, 2027 | All | Unknown | <a href="https://lyfehacks.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to LyfeHacks 2027"></a> | Dec 16 |
 | SheHacks+ 11 | MLH | London, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | 🔒 | Dec 13 |
 | United Hacks V8 | Hack United | Virtual | Virtual | Jan 8–10, 2027 | All | $18,700 | 🔒 | Nov 21 |
 | DeFy'27 | MLH | Chennai, Tamil Nadu, IN | In-Person | Jan 9–10, 2027 | College | Unknown | <a href="https://defy.daocommunity.in/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeFy%2727" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DeFy'27"></a> | Dec 15 |
