@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->769 hackathons tracked<!-- /STATS -->
+<!-- STATS -->770 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -80,6 +80,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | HACK WITH GDG S4 | Unknown | K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hack-with-gdg-s4.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK WITH GDG S4"></a> | Dec 12 |
 | Hoya Hacks | MLH | Washington, DC, US | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://www.hoyahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hoya+Hacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hoya Hacks"></a> | Dec 13 |
 | Hoya Hacks 2027 | Hoya Hacks | Healey Family Student Center | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hoya-hacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hoya Hacks 2027"></a> | Nov 22 |
+| iNTUition V13.0 | IEEE NTU Student Branch | Virtual | Virtual | Jan 22–23, 2027 | All | $4,600 | <a href="https://intuition-v13-0-32403.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to iNTUition V13.0"></a> | Dec 16 |
 | TechNova | MLH | Waterloo, Ontario, CA | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TechNova"></a> | Dec 13 |
 | DevNexus Vidisha | Unknown | V V NATU COMPUTER CENTER, SATI Campus, Vidisha, Madhya Pradesh, India | In-Person | Jan 24, 2027 | All | Unknown | <a href="https://devnexus-3.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DevNexus Vidisha"></a> | Dec 15 |
 | Hack Nexus 2027 | Unknown | Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India | In-Person | Jan 24, 2027 | All | $100 | <a href="https://hack-nexus.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Nexus 2027"></a> | Dec 12 |
