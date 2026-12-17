@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->777 hackathons tracked<!-- /STATS -->
+<!-- STATS -->778 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -49,6 +49,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | MOROCCO DEV CHALLENGE 2027 | Independent Student Organizer | Virtual | Virtual | Jan 1–8, 2027 | All | Unknown | 🔒 | Dec 1 |
 | Steel City Codes Healthcare Hackathon | Steel City Codes | Virtual | Virtual | Jan 1–15, 2027 | All | Unknown | 🔒 | Nov 24 |
 | FrostByte | Vraelis | Virtual | Virtual | Jan 2–10, 2027 | All | $500 | 🔒 | Dec 3 |
+| Interlake Programming Club 2026 Winter Hackathon | Interlake Programming Club | Interlake High School | In-Person | Jan 2–4, 2027 | All | Unknown | <a href="https://ipc-26-winter-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Interlake Programming Club 2026 Winter Hackathon"></a> | Dec 17 |
 | QTigerTraceX | School of Information Sciences | Chennai- tamilnadu | In-Person | Jan 2–4, 2027 | All | Unknown | <a href="https://qtigertracex.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to QTigerTraceX"></a> | Dec 17 |
 | Startup Sengal 2027 | Unknown | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India | In-Person | Jan 6–7, 2027 | All | Unknown | <a href="https://startup-sengal-2026.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Startup Sengal 2027"></a> | Dec 17 |
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | 🔒 | Nov 21 |
