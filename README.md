@@ -20,10 +20,8 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | AI in Finance: Investing & Financial Decisions | Open Health AI Collective | Virtual | Virtual | Dec 10, 2026 – Jan 10, 2027 | All | Unknown | 🔒 | Dec 8 |
 | Arioron Think 2026 | Arioron | Virtual | Virtual | Dec 10–17, 2026 | All | Unknown | 🔒 | Nov 15 |
 | Computational Science Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 10–26, 2026 | All | Unknown | 🔒 | Dec 10 |
-| Meltdown Hacks | Markham Hackers | Virtual | Virtual | Dec 10–16, 2026 | All | Unknown | 🔒 | Dec 6 |
 | Ryze Hacks 2026 | ryze | Virtual | Virtual | Dec 10–18, 2026 | All | Unknown | 🔒 | Nov 15 |
 | NeuroAI Hackathon | NeuroAI Initiative | Virtual | Virtual | Dec 13–27, 2026 | All | $50 | 🔒 | Dec 12 |
-| Hackerz-Ember | Unknown | Virtual | Virtual | Dec 14–16, 2026 | All | Unknown | <a href="https://hackerzember.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hackerz-Ember"></a> | Dec 12 |
 | Syntax Hacks 2026 | Syntax Hacks Team | Virtual | Virtual | Dec 14, 2026 – Jan 17, 2027 | All | Unknown | 🔒 | Nov 21 |
 | Hackfinity27 | Unknown | Virtual | Virtual | Dec 15–18, 2026 | All | Unknown | <a href="https://hackfinity27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hackfinity27"></a> | Dec 12 |
 | SKYVEX'27 | Unknown | Virtual | Virtual | Dec 15–28, 2026 | All | Unknown | <a href="https://skyvex.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to SKYVEX'27"></a> | Dec 16 |
@@ -54,7 +52,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | 🔒 | Nov 21 |
 | DeFy'27 | VIT Chennai | VIT Chennai | In-Person | Jan 8–10, 2027 | All | Unknown | 🔒 | Dec 7 |
 | Hack Canada 2027 | MLH | Toronto, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | <a href="https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Canada 2027"></a> | Dec 13 |
-| LyfeHacks 2027 | Nerds Room Singapore | Virtual | Virtual | Jan 8–10, 2027 | All | Unknown | <a href="https://lyfehacks.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to LyfeHacks 2027"></a> | Dec 16 |
+| LyfeHacks 2027 | Nerds Room Singapore | Virtual | Virtual | Jan 8–10, 2027 | All | Unknown | 🔒 | Dec 16 |
 | SheHacks+ 11 | MLH | London, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | 🔒 | Dec 13 |
 | United Hacks V8 | Hack United | Virtual | Virtual | Jan 8–10, 2027 | All | $18,700 | 🔒 | Nov 21 |
 | DeFy'27 | MLH | Chennai, Tamil Nadu, IN | In-Person | Jan 9–10, 2027 | College | Unknown | <a href="https://defy.daocommunity.in/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeFy%2727" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DeFy'27"></a> | Dec 15 |
@@ -133,12 +131,14 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 <!-- TABLE_START past -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
 | --------- | --------- | -------- | ---- | ----- | ------- | ----- | ----- | ----- |
+| Hackerz-Ember | Unknown | Virtual | Virtual | Dec 14–16, 2026 | All | Unknown | <a href="https://hackerzember.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hackerz-Ember"></a> | Dec 12 |
 | Algosoup FDE Hackathon | Algosoup | Corgi Cafe | In-Person | Dec 13, 2026 | All | Unknown | 🔒 | Dec 3 |
 | hack::peel 2026 | Absolute Robotics #4308 | The Woodlands Secondary School | In-Person | Dec 12–13, 2026 | All | Unknown | 🔒 | Nov 15 |
 | AI Sprouts Winter Hackathon | AI Sprouts | Virtual | Virtual | Dec 12, 2026 | All | $100 | 🔒 | Dec 7 |
 | SpyHack | Manchester Intelligence Society | Nancy Rothwell Building | In-Person | Dec 12, 2026 | All | Unknown | 🔒 | Dec 12 |
 | Global AI and Robotics Hackathon 2026 | IEEE RAS Studendent Branch at COMSAT ATD | Virtual | Virtual | Dec 12–13, 2026 | All | Unknown | 🔒 | Dec 12 |
 | bitsxlaMarató 2026 | Hackers@UPC | FIB(Facultat d'Informàtica de Barcelona) | In-Person | Dec 11–13, 2026 | All | Unknown | 🔒 | Nov 30 |
+| Meltdown Hacks | Markham Hackers | Virtual | Virtual | Dec 10–16, 2026 | All | Unknown | 🔒 | Dec 6 |
 | Mel AI Demo Day & Vice City Game Night | mel | miami dade college | In-Person | Dec 10, 2026 | All | Unknown | 🔒 | Dec 8 |
 | PromptWarsXSyntaxSquad | syntaxsquad | Virtual | Virtual | Dec 9, 2026 | All | Unknown | 🔒 | Nov 27 |
 | Circuitbreak 2026: Software Hackathon | GEAR Club | Gear Innovative International School | In-Person | Dec 8, 2026 | All | Unknown | 🔒 | Nov 30 |
