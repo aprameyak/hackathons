@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->775 hackathons tracked<!-- /STATS -->
+<!-- STATS -->776 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -49,6 +49,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | MOROCCO DEV CHALLENGE 2027 | Independent Student Organizer | Virtual | Virtual | Jan 1–8, 2027 | All | Unknown | 🔒 | Dec 1 |
 | Steel City Codes Healthcare Hackathon | Steel City Codes | Virtual | Virtual | Jan 1–15, 2027 | All | Unknown | 🔒 | Nov 24 |
 | FrostByte | Vraelis | Virtual | Virtual | Jan 2–10, 2027 | All | $500 | 🔒 | Dec 3 |
+| QTigerTraceX | School of Information Sciences | Chennai- tamilnadu | In-Person | Jan 2–4, 2027 | All | Unknown | <a href="https://qtigertracex.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to QTigerTraceX"></a> | Dec 17 |
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | 🔒 | Nov 21 |
 | DeFy'27 | VIT Chennai | VIT Chennai | In-Person | Jan 8–10, 2027 | All | Unknown | 🔒 | Dec 7 |
 | Hack Canada 2027 | MLH | Toronto, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | <a href="https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Canada 2027"></a> | Dec 13 |
