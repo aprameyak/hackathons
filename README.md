@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->778 hackathons tracked<!-- /STATS -->
+<!-- STATS -->779 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -29,6 +29,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | HackNorth: Polar Edition | Unknown | VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India | In-Person | Dec 17–18, 2026 | All | $1,416 | <a href="https://hacknorth.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackNorth: Polar Edition"></a> | Dec 12 |
 | U-Tec Hackathon Gamma | United Technical College | Bharatpur-11, Chitwan | In-Person | Dec 17–18, 2026 | All | Unknown | 🔒 | Dec 5 |
 | hack55 | hack55 | Virtual | Virtual | Dec 18–21, 2026 | All | Unknown | 🔒 | Dec 3 |
+| HackPHHS 2026 Winter | None | Morris Plains, NJ, USA | In-Person | Dec 18, 2026 | All | Unknown | <a href="https://hackphhs-2026-winter.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackPHHS 2026 Winter"></a> | Dec 18 |
 | OVO Hack 48 | Ovo Talent | Virtual | Virtual | Dec 18–20, 2026 | All | Unknown | 🔒 | Nov 16 |
 | CodeTheCure Winter Hackathon | CodeTheCure | Virtual | Virtual | Dec 19, 2026 – Jan 6, 2027 | All | Unknown | 🔒 | Nov 20 |
 | Cosmo Hacks 2026 | Cosmo Hacks | Virtual | Virtual | Dec 19, 2026 – Jan 18, 2027 | All | $146,805 | 🔒 | Nov 21 |
