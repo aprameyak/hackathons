@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->779 hackathons tracked<!-- /STATS -->
+<!-- STATS -->780 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -28,6 +28,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Women in Data 2026 | women in data | Virtual | Virtual | Dec 15–18, 2026 | All | Unknown | 🔒 | Nov 28 |
 | HackNorth: Polar Edition | Unknown | VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India | In-Person | Dec 17–18, 2026 | All | $1,416 | <a href="https://hacknorth.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackNorth: Polar Edition"></a> | Dec 12 |
 | U-Tec Hackathon Gamma | United Technical College | Bharatpur-11, Chitwan | In-Person | Dec 17–18, 2026 | All | Unknown | 🔒 | Dec 5 |
+| Chain Forge | Unknown | Virtual | Virtual | Dec 18–19, 2026 | All | Unknown | <a href="https://chain-forge.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Chain Forge"></a> | Dec 18 |
 | hack55 | hack55 | Virtual | Virtual | Dec 18–21, 2026 | All | Unknown | 🔒 | Dec 3 |
 | HackPHHS 2026 Winter | None | Morris Plains, NJ, USA | In-Person | Dec 18, 2026 | All | Unknown | <a href="https://hackphhs-2026-winter.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackPHHS 2026 Winter"></a> | Dec 18 |
 | OVO Hack 48 | Ovo Talent | Virtual | Virtual | Dec 18–20, 2026 | All | Unknown | 🔒 | Nov 16 |
