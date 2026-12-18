@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->781 hackathons tracked<!-- /STATS -->
+<!-- STATS -->782 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -117,6 +117,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Stevens QuackHacks 2027 | Stevens Women in Computer Science | SIT - Babbio Building | In-Person | Feb 6–7, 2027 | All | Unknown | 🔒 | Dec 10 |
 | Minefesto 2K27 | Unknown | Kolkata, West Bengal, India | In-Person | Feb 13–14, 2027 | All | Unknown | <a href="https://minefesto2k27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Minefesto 2K27"></a> | Dec 12 |
 | TreeHacks | Stanford University | Stanford, CA | In-Person | Feb 14–16, 2027 | College | Unknown | <a href="https://treehacks.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TreeHacks"></a> | Sep 3 |
+| MedTech Innovators Challenge | Unknown | Virtual | Virtual | Feb 15–17, 2027 | All | Unknown | <a href="https://medtech-innovators-challenge.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to MedTech Innovators Challenge"></a> | Dec 18 |
 | HACK2027 | Unknown | Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu, India | In-Person | Feb 18–19, 2027 | All | Unknown | <a href="https://hack2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK2027"></a> | Dec 12 |
 | doubleSlash 5.0 | Unknown | School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India | In-Person | Feb 27–28, 2027 | All | Unknown | <a href="https://doubleslash5.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to doubleSlash 5.0"></a> | Dec 12 |
 | Electrothon 9.0 | Unknown | National Institute of Technology, Hamirpur (NIT - Hamirpur), NIT, Hamirpur, Himachal Pradesh, India | In-Person | Mar 5–7, 2027 | All | Unknown | <a href="https://electrothon-9.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Electrothon 9.0"></a> | Dec 16 |
