@@ -18,7 +18,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hack4Service: AcessHack | Hack4Service | Virtual | Virtual | Dec 7–18, 2026 | All | $35 | 🔒 | Dec 4 |
 | CSAI RESEARCH \| WINTER 26 | Cal Poly San Luis Obispo | Virtual | Virtual | Dec 8–31, 2026 | All | $1,000 | 🔒 | Dec 8 |
 | AI in Finance: Investing & Financial Decisions | Open Health AI Collective | Virtual | Virtual | Dec 10, 2026 – Jan 10, 2027 | All | Unknown | 🔒 | Dec 8 |
-| Arioron Think 2026 | Arioron | Virtual | Virtual | Dec 10–17, 2026 | All | Unknown | 🔒 | Nov 15 |
 | Computational Science Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 10–26, 2026 | All | Unknown | 🔒 | Dec 10 |
 | Ryze Hacks 2026 | ryze | Virtual | Virtual | Dec 10–18, 2026 | All | Unknown | 🔒 | Nov 15 |
 | NeuroAI Hackathon | NeuroAI Initiative | Virtual | Virtual | Dec 13–27, 2026 | All | $50 | 🔒 | Dec 12 |
@@ -49,8 +48,8 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | MOROCCO DEV CHALLENGE 2027 | Independent Student Organizer | Virtual | Virtual | Jan 1–8, 2027 | All | Unknown | 🔒 | Dec 1 |
 | Steel City Codes Healthcare Hackathon | Steel City Codes | Virtual | Virtual | Jan 1–15, 2027 | All | Unknown | 🔒 | Nov 24 |
 | FrostByte | Vraelis | Virtual | Virtual | Jan 2–10, 2027 | All | $500 | 🔒 | Dec 3 |
-| Interlake Programming Club 2026 Winter Hackathon | Interlake Programming Club | Interlake High School | In-Person | Jan 2–4, 2027 | All | Unknown | <a href="https://ipc-26-winter-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Interlake Programming Club 2026 Winter Hackathon"></a> | Dec 17 |
-| QTigerTraceX | School of Information Sciences | Chennai- tamilnadu | In-Person | Jan 2–4, 2027 | All | Unknown | <a href="https://qtigertracex.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to QTigerTraceX"></a> | Dec 17 |
+| Interlake Programming Club 2026 Winter Hackathon | Interlake Programming Club | Interlake High School | In-Person | Jan 2–4, 2027 | All | Unknown | 🔒 | Dec 17 |
+| QTigerTraceX | School of Information Sciences | Chennai- tamilnadu | In-Person | Jan 2–4, 2027 | All | Unknown | 🔒 | Dec 17 |
 | Startup Sengal 2027 | Unknown | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India | In-Person | Jan 6–7, 2027 | All | Unknown | <a href="https://startup-sengal-2026.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Startup Sengal 2027"></a> | Dec 17 |
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | 🔒 | Nov 21 |
 | DeFy'27 | VIT Chennai | VIT Chennai | In-Person | Jan 8–10, 2027 | All | Unknown | 🔒 | Dec 7 |
@@ -141,6 +140,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | SpyHack | Manchester Intelligence Society | Nancy Rothwell Building | In-Person | Dec 12, 2026 | All | Unknown | 🔒 | Dec 12 |
 | Global AI and Robotics Hackathon 2026 | IEEE RAS Studendent Branch at COMSAT ATD | Virtual | Virtual | Dec 12–13, 2026 | All | Unknown | 🔒 | Dec 12 |
 | bitsxlaMarató 2026 | Hackers@UPC | FIB(Facultat d'Informàtica de Barcelona) | In-Person | Dec 11–13, 2026 | All | Unknown | 🔒 | Nov 30 |
+| Arioron Think 2026 | Arioron | Virtual | Virtual | Dec 10–17, 2026 | All | Unknown | 🔒 | Nov 15 |
 | Meltdown Hacks | Markham Hackers | Virtual | Virtual | Dec 10–16, 2026 | All | Unknown | 🔒 | Dec 6 |
 | Mel AI Demo Day & Vice City Game Night | mel | miami dade college | In-Person | Dec 10, 2026 | All | Unknown | 🔒 | Dec 8 |
 | PromptWarsXSyntaxSquad | syntaxsquad | Virtual | Virtual | Dec 9, 2026 | All | Unknown | 🔒 | Nov 27 |
