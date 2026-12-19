@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->782 hackathons tracked<!-- /STATS -->
+<!-- STATS -->783 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -30,6 +30,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | CrackleHacks | Deific Studios | Virtual | Virtual | Dec 20–30, 2026 | All | $20 | 🔒 | Nov 25 |
 | ForgeHacks December 2026 | ForgeHacks | Virtual | Virtual | Dec 20–27, 2026 | All | $11,808 | 🔒 | Dec 4 |
 | Global FinTech Innovation Challenge 2026 | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 6 |
+| Global Mathematical Modeling & Innovation Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | <a href="https://gil-math-modeling.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Global Mathematical Modeling & Innovation Challenge"></a> | Dec 19 |
 | Vibe Code Animated Maps | Mappi Studio | South Plainfield Library | In-Person | Dec 20, 2026 | All | Unknown | 🔒 | Nov 15 |
 | checkpoint x lineage — unfinished business | Checkpoint | Virtual | Virtual | Dec 21–27, 2026 | All | Unknown | 🔒 | Dec 14 |
 | Agora Edtech Sprint (HCM) | VisionTech | Vietnam | In-Person | Dec 22–28, 2026 | All | $8,000 | 🔒 | Dec 14 |
