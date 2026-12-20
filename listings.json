@@ -8652,6 +8652,18 @@
     "date_added": "2026-12-16"
   },
   {
+    "name": "NUS FinTech Summit 2027",
+    "organizer": "NUS Fintech Society",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-12",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://nus-fintech-summit-2027.devpost.com/",
+    "date_added": "2026-12-20"
+  },
+  {
     "name": "Haxiom Winter Hackathon",
     "organizer": "Haxiom",
     "location": "Redmond, WA, USA",
