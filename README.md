@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->784 hackathons tracked<!-- /STATS -->
+<!-- STATS -->785 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -75,6 +75,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Boilermake XIV | MLH | West Lafayette, Indiana, US | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://boilermake.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Boilermake+XIV" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Boilermake XIV"></a> | Dec 13 |
 | HACK 6.0 | Unknown | NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hack-1736.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK 6.0"></a> | Dec 12 |
 | HACK WITH GDG S4 | Unknown | K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hack-with-gdg-s4.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK WITH GDG S4"></a> | Dec 12 |
+| HackCWRU2027 | HackCWRU | Sears Think[box] | In-Person | Jan 22–24, 2027 | All | $10,000 | <a href="https://hackcwru2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackCWRU2027"></a> | Dec 20 |
 | Hoya Hacks | MLH | Washington, DC, US | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://www.hoyahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hoya+Hacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hoya Hacks"></a> | Dec 13 |
 | Hoya Hacks 2027 | Hoya Hacks | Healey Family Student Center | In-Person | Jan 22–24, 2027 | All | Unknown | 🔒 | Nov 22 |
 | iNTUition V13.0 | IEEE NTU Student Branch | Virtual | Virtual | Jan 22–23, 2027 | All | $4,600 | 🔒 | Dec 16 |
