@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->783 hackathons tracked<!-- /STATS -->
+<!-- STATS -->784 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -21,12 +21,12 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Syntax Hacks 2026 | Syntax Hacks Team | Virtual | Virtual | Dec 14, 2026 – Jan 17, 2027 | All | Unknown | 🔒 | Nov 21 |
 | SKYVEX'27 | Unknown | Virtual | Virtual | Dec 15–28, 2026 | All | Unknown | <a href="https://skyvex.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to SKYVEX'27"></a> | Dec 16 |
 | TechFiesta'27 | Pune Institute of Computer Technology | Virtual | Virtual | Dec 15–20, 2026 | All | Unknown | 🔒 | Dec 10 |
-| Chain Forge | Unknown | Virtual | Virtual | Dec 18–19, 2026 | All | Unknown | <a href="https://chain-forge.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Chain Forge"></a> | Dec 18 |
 | hack55 | hack55 | Virtual | Virtual | Dec 18–21, 2026 | All | Unknown | 🔒 | Dec 3 |
 | OVO Hack 48 | Ovo Talent | Virtual | Virtual | Dec 18–20, 2026 | All | Unknown | 🔒 | Nov 16 |
 | CodeTheCure Winter Hackathon | CodeTheCure | Virtual | Virtual | Dec 19, 2026 – Jan 6, 2027 | All | Unknown | 🔒 | Nov 20 |
 | Cosmo Hacks 2026 | Cosmo Hacks | Virtual | Virtual | Dec 19, 2026 – Jan 18, 2027 | All | $146,805 | 🔒 | Nov 21 |
 | AI for Humanity | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 1 |
+| AQX Sports Analytics Data Bowl 5.0 | Devpost | Virtual | Virtual | Dec 20, 2026 – Jan 5, 2027 | All | Unknown | <a href="https://aqxanalyticsfive.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to AQX Sports Analytics Data Bowl 5.0"></a> | Dec 20 |
 | CrackleHacks | Deific Studios | Virtual | Virtual | Dec 20–30, 2026 | All | $20 | 🔒 | Nov 25 |
 | ForgeHacks December 2026 | ForgeHacks | Virtual | Virtual | Dec 20–27, 2026 | All | $11,808 | 🔒 | Dec 4 |
 | Global FinTech Innovation Challenge 2026 | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 6 |
@@ -130,6 +130,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
 | --------- | --------- | -------- | ---- | ----- | ------- | ----- | ----- | ----- |
 | HackPHHS 2026 Winter | None | Morris Plains, NJ, USA | In-Person | Dec 18, 2026 | All | Unknown | 🔒 | Dec 18 |
+| Chain Forge | Unknown | Virtual | Virtual | Dec 18–19, 2026 | All | Unknown | <a href="https://chain-forge.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Chain Forge"></a> | Dec 18 |
 | U-Tec Hackathon Gamma | United Technical College | Bharatpur-11, Chitwan | In-Person | Dec 17–18, 2026 | All | Unknown | 🔒 | Dec 5 |
 | HackNorth: Polar Edition | Unknown | VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India | In-Person | Dec 17–18, 2026 | All | $1,416 | <a href="https://hacknorth.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackNorth: Polar Edition"></a> | Dec 12 |
 | Women in Data 2026 | women in data | Virtual | Virtual | Dec 15–18, 2026 | All | Unknown | 🔒 | Nov 28 |
