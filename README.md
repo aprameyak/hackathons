@@ -26,11 +26,11 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | CodeTheCure Winter Hackathon | CodeTheCure | Virtual | Virtual | Dec 19, 2026 – Jan 6, 2027 | All | Unknown | 🔒 | Nov 20 |
 | Cosmo Hacks 2026 | Cosmo Hacks | Virtual | Virtual | Dec 19, 2026 – Jan 18, 2027 | All | $146,805 | 🔒 | Nov 21 |
 | AI for Humanity | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 1 |
-| AQX Sports Analytics Data Bowl 5.0 | Devpost | Virtual | Virtual | Dec 20, 2026 – Jan 5, 2027 | All | Unknown | <a href="https://aqxanalyticsfive.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to AQX Sports Analytics Data Bowl 5.0"></a> | Dec 20 |
+| AQX Sports Analytics Data Bowl 5.0 | Devpost | Virtual | Virtual | Dec 20, 2026 – Jan 5, 2027 | All | Unknown | 🔒 | Dec 20 |
 | CrackleHacks | Deific Studios | Virtual | Virtual | Dec 20–30, 2026 | All | $20 | 🔒 | Nov 25 |
 | ForgeHacks December 2026 | ForgeHacks | Virtual | Virtual | Dec 20–27, 2026 | All | $11,808 | 🔒 | Dec 4 |
 | Global FinTech Innovation Challenge 2026 | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 6 |
-| Global Mathematical Modeling & Innovation Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | <a href="https://gil-math-modeling.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Global Mathematical Modeling & Innovation Challenge"></a> | Dec 19 |
+| Global Mathematical Modeling & Innovation Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 19 |
 | Vibe Code Animated Maps | Mappi Studio | South Plainfield Library | In-Person | Dec 20, 2026 | All | Unknown | 🔒 | Nov 15 |
 | checkpoint x lineage — unfinished business | Checkpoint | Virtual | Virtual | Dec 21–27, 2026 | All | Unknown | 🔒 | Dec 14 |
 | Agora Edtech Sprint (HCM) | VisionTech | Vietnam | In-Person | Dec 22–28, 2026 | All | $8,000 | 🔒 | Dec 14 |
