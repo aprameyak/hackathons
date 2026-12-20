@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->785 hackathons tracked<!-- /STATS -->
+<!-- STATS -->786 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -80,6 +80,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hoya Hacks 2027 | Hoya Hacks | Healey Family Student Center | In-Person | Jan 22–24, 2027 | All | Unknown | 🔒 | Nov 22 |
 | iNTUition V13.0 | IEEE NTU Student Branch | Virtual | Virtual | Jan 22–23, 2027 | All | $4,600 | 🔒 | Dec 16 |
 | TechNova | MLH | Waterloo, Ontario, CA | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TechNova"></a> | Dec 13 |
+| JerseyJam | NJhackers | Virtual | Virtual | Jan 23–30, 2027 | All | $1,000 | <a href="https://jerseyjam.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to JerseyJam"></a> | Dec 20 |
 | DevNexus Vidisha | Unknown | V V NATU COMPUTER CENTER, SATI Campus, Vidisha, Madhya Pradesh, India | In-Person | Jan 24, 2027 | All | Unknown | <a href="https://devnexus-3.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DevNexus Vidisha"></a> | Dec 15 |
 | Hack Nexus 2027 | Unknown | Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India | In-Person | Jan 24, 2027 | All | $100 | <a href="https://hack-nexus.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Nexus 2027"></a> | Dec 12 |
 | SunnyHacks Jan 2027 | SunnyHacks | Virtual | Virtual | Jan 25 – Feb 1, 2027 | All | Unknown | 🔒 | Nov 29 |

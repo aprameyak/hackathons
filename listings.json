@@ -8976,6 +8976,18 @@
     "date_added": "2026-12-20"
   },
   {
+    "name": "JerseyJam",
+    "organizer": "NJhackers",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-30",
+    "open_to": "All",
+    "prize_pool": "$1,000",
+    "url": "https://jerseyjam.devpost.com/",
+    "date_added": "2026-12-20"
+  },
+  {
     "name": "Hack Nexus 2027",
     "organizer": "Unknown",
     "location": "Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India",
