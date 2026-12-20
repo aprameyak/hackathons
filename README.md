@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->787 hackathons tracked<!-- /STATS -->
+<!-- STATS -->788 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -38,6 +38,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | 12 days of AI | Westwood AI Club | Virtual | Virtual | Dec 25, 2026 – Jan 14, 2027 | All | Unknown | 🔒 | Dec 14 |
 | ETHChiangmai & Longevity Hackathon 2026 | Unknown | 4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand | In-Person | Dec 26–27, 2026 | All | Unknown | <a href="https://chiangmai.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ETHChiangmai & Longevity Hackathon 2026"></a> | Dec 12 |
 | HackTheCure | HackTheCure | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | 🔒 | Nov 16 |
+| hack-mas | Unknown | Virtual | Virtual | Dec 29–30, 2026 | All | Unknown | <a href="https://hack-mas.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to hack-mas"></a> | Dec 20 |
 | evensonarisnord | HoustonHacks2026 | Virtual | Virtual | Dec 31, 2026 | All | $150 | 🔒 | Nov 15 |
 | Interloop AI Hackathon | Interloop Consulting | Delhi NCR | In-Person | Jan 1–7, 2027 | All | Unknown | 🔒 | Dec 4 |
 | MOROCCO DEV CHALLENGE 2027 | Independent Student Organizer | Virtual | Virtual | Jan 1–8, 2027 | All | Unknown | 🔒 | Dec 1 |
