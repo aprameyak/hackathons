@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->789 hackathons tracked<!-- /STATS -->
+<!-- STATS -->790 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -76,6 +76,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hoya Hacks | MLH | Washington, DC, US | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://www.hoyahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hoya+Hacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hoya Hacks"></a> | Dec 13 |
 | Hoya Hacks 2027 | Hoya Hacks | Healey Family Student Center | In-Person | Jan 22–24, 2027 | All | Unknown | 🔒 | Nov 22 |
 | iNTUition V13.0 | IEEE NTU Student Branch | Virtual | Virtual | Jan 22–23, 2027 | All | $4,600 | 🔒 | Dec 16 |
+| LNMHacks 9.0 | MLH | Jaipur, Rajasthan, IN | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://lnmhacks.live/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=LNMHacks+9.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to LNMHacks 9.0"></a> | Dec 21 |
 | TechNova | MLH | Waterloo, Ontario, CA | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TechNova"></a> | Dec 13 |
 | JerseyJam | NJhackers | Virtual | Virtual | Jan 23–30, 2027 | All | $1,000 | 🔒 | Dec 20 |
 | DevNexus Vidisha | Unknown | V V NATU COMPUTER CENTER, SATI Campus, Vidisha, Madhya Pradesh, India | In-Person | Jan 24, 2027 | All | Unknown | <a href="https://devnexus-3.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DevNexus Vidisha"></a> | Dec 15 |
