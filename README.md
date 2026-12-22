@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->796 hackathons tracked<!-- /STATS -->
+<!-- STATS -->794 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -43,7 +43,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Startup Sengal 2027 | Unknown | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India | In-Person | Jan 6–7, 2027 | All | Unknown | <a href="https://startup-sengal-2026.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Startup Sengal 2027"></a> | Dec 17 |
 | BrébeufHx 10.0 | MLH | Montreal, Quebec, CA | In-Person | Jan 8–9, 2027 | College | Unknown | <a href="https://brebeufhackathon.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Br%C3%A9beufHx+10.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to BrébeufHx 10.0"></a> | Dec 22 |
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | 🔒 | Nov 21 |
-| DeFy'27 | VIT Chennai | VIT Chennai | In-Person | Jan 8–10, 2027 | All | Unknown | 🔒 | Dec 7 |
 | Hack Canada 2027 | MLH | Toronto, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | <a href="https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Canada 2027"></a> | Dec 13 |
 | LyfeHacks 2027 | Nerds Room Singapore | Virtual | Virtual | Jan 8–10, 2027 | All | Unknown | 🔒 | Dec 16 |
 | NUS FinTech Summit 2027 | NUS Fintech Society | Virtual | Virtual | Jan 8–12, 2027 | All | Unknown | 🔒 | Dec 20 |
@@ -224,7 +223,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Tech For Community 2026 | TecNurtur | Memorial University of Newfoundland | In-Person | Nov 21, 2026 | All | Unknown | 🔒 | Nov 20 |
 | BiokindxUBSA 2026 Datathon | Biokind Analytics | Virtual | Virtual | Nov 21, 2026 | All | Unknown | 🔒 | Nov 21 |
 | Money Talks #3 | Block Convey | Gabelli School of Business New York, NY | In-Person | Nov 21, 2026 | All | Unknown | 🔒 | Nov 21 |
-| RT Audit Hack 777 | <img src=x onerror=window.__orgxss=1> | Test Location | In-Person | Nov 21–23, 2026 | All | $100 | 🔒 | Nov 21 |
 | CrossPointX 2026 | Science Innovation Association of XJTLU | Virtual | Virtual | Nov 20–22, 2026 | All | Unknown | 🔒 | Nov 14 |
 | Hack Western 13 | Hack Western | Ronald D. Schmeichel Building | In-Person | Nov 20–22, 2026 | All | Unknown | 🔒 | Nov 14 |
 | CSAIC Hack-AI-Thon | Computer Science and AI Circle @ IISH | Virtual | Virtual | Nov 20–24, 2026 | All | Unknown | 🔒 | Nov 14 |
@@ -283,7 +281,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | BUHACK 2.0 | HKBU Coding Club | Virtual | Virtual | Nov 13–15, 2026 | All | Unknown | 🔒 | Nov 1 |
 | Engage Test | Engage Group | Dubai | In-Person | Nov 13–15, 2026 | All | $20 | 🔒 | Nov 2 |
 | IBM Qiskit Hackathon - Bangladesh | DevChangeMakers Community | BRAC University | In-Person | Nov 13–14, 2026 | All | Unknown | 🔒 | Nov 4 |
-| BYU-Idaho: i-Hack 2026: Reinventing the Past | Brigham Young University - Idaho CSE Dep | Science &amp; Technology Building (STC) | In-Person | Nov 13–14, 2026 | All | Unknown | 🔒 | Nov 6 |
+| BYU-Idaho: i-Hack 2026: Reinventing the Past | Brigham Young University - Idaho CSE Dep | Science & Technology Building (STC) | In-Person | Nov 13–14, 2026 | All | Unknown | 🔒 | Nov 6 |
 | GTransformer AI Buildathon 2026 — AI for Global Good | GTransformer Foundation | Milpitas, Bay Area + Online | In-Person | Nov 13–15, 2026 | All | $1,000 | 🔒 | Nov 7 |
 | University Blockchain Conference Hackathon 2026 | college.xyz | University of Texas at Austin | In-Person | Nov 13–20, 2026 | All | $22,000 | 🔒 | Nov 7 |
 | Build with Gemma - Innovate in Windsor | Google Developer Groups Windsor | University of Windsor | In-Person | Nov 13–20, 2026 | All | Unknown | 🔒 | Nov 7 |
@@ -547,7 +545,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hack Atlantic | Hack Atlantic | Fredericton, New Brunswick | In-Person | Sep 27, 2026 | All | Unknown | 🔒 | Sep 5 |
 | Sherubtse Hackathon 2026 | Sherubtse College | Sherubtse College, Kanglung, Bhutan | In-Person | Sep 26–27, 2026 | All | Unknown | 🔒 | Sep 3 |
 | Shower Hacks | Shower Hacks | Bay Area | In-Person | Sep 26, 2026 | All | $9,550 | 🔒 | Sep 3 |
-| &HACKS XII | MLH | William &amp; Mary - ISC4 | In-Person | Sep 26–27, 2026 | All | $3,985 | 🔒 | Sep 3 |
+| &HACKS XII | MLH | William & Mary - ISC4 | In-Person | Sep 26–27, 2026 | All | $3,985 | 🔒 | Sep 3 |
 | Test Flight: Glasswing Ventures AI Hackathon | Glasswing Ventures | Glasswing Ventures | In-Person | Sep 26–27, 2026 | All | Unknown | 🔒 | Sep 3 |
 | Cyber Hawk Hack Days | monmouth university | Monmouth University | In-Person | Sep 26, 2026 | All | Unknown | 🔒 | Sep 3 |
 | Lake Oswego Hacks | Lake Monsters Robotics (frc2635) | Virtual | Virtual | Sep 26–27, 2026 | All | $260 | 🔒 | Sep 12 |
