@@ -56,14 +56,18 @@ def add_hackathon(listings: list, entry: dict, seen: dict) -> bool:
     url_norm = normalize_url(entry.get('url', ''))
     name_key = entry.get('name', '').strip().lower()
     organizer_key = entry.get('organizer', '').strip().lower()
+    start = entry.get('start_date', '')
 
     for existing in listings:
         existing_url_norm = normalize_url(existing.get('url', ''))
         if url_norm and existing_url_norm and url_norm == existing_url_norm:
             return False
-        if (existing.get('name', '').strip().lower() == name_key
-                and existing.get('organizer', '').strip().lower() == organizer_key):
-            return False
+        if existing.get('name', '').strip().lower() == name_key:
+            other_start = existing.get('start_date', '')
+            if not start or not other_start or start == other_start:
+                return False
+            if existing.get('organizer', '').strip().lower() == organizer_key:
+                return False
 
     if url_norm and url_norm in seen:
         return False
