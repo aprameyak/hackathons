@@ -2510,7 +2510,7 @@
   {
     "name": "SaugaHacks",
     "organizer": "Sauga Hacks",
-    "location": "Mississauga ",
+    "location": "Mississauga",
     "mode": "In-Person",
     "start_date": "2026-09-12",
     "end_date": "2026-09-12",
@@ -2834,7 +2834,7 @@
   {
     "name": "SteelHacks XIII",
     "organizer": "PittCSC",
-    "location": "University of Pittsburgh - Posvar Hall ",
+    "location": "University of Pittsburgh - Posvar Hall",
     "mode": "In-Person",
     "start_date": "2026-09-19",
     "end_date": "2026-09-20",
@@ -3145,7 +3145,7 @@
   },
   {
     "name": "J\u0101griti Hacks",
-    "organizer": "J\u0101griti Technologies PVT LTD ",
+    "organizer": "J\u0101griti Technologies PVT LTD",
     "location": "Virtual",
     "mode": "Virtual",
     "start_date": "2026-09-25",
@@ -3194,7 +3194,7 @@
   {
     "name": "&HACKS XII",
     "organizer": "MLH",
-    "location": "William &amp; Mary - ISC4",
+    "location": "William & Mary - ISC4",
     "mode": "In-Person",
     "start_date": "2026-09-26",
     "end_date": "2026-09-27",
@@ -3338,7 +3338,7 @@
   {
     "name": "HackNite",
     "organizer": "ACM at UC",
-    "location": "University of Cincinnati - Baldwin ",
+    "location": "University of Cincinnati - Baldwin",
     "mode": "In-Person",
     "start_date": "2026-09-26",
     "end_date": "2026-09-27",
@@ -3470,7 +3470,7 @@
   {
     "name": "Hack Apertus",
     "organizer": "aiLights Association",
-    "location": "Grand Finals 2027 ",
+    "location": "Grand Finals 2027",
     "mode": "In-Person",
     "start_date": "2026-10-01",
     "end_date": "2026-10-16",
@@ -4478,7 +4478,7 @@
   {
     "name": "United Arab Emirates vs Saudi Arabia",
     "organizer": "World Hackathon Federation",
-    "location": "Abu Dhabi ",
+    "location": "Abu Dhabi",
     "mode": "In-Person",
     "start_date": "2026-10-16",
     "end_date": "2026-10-16",
@@ -4550,7 +4550,7 @@
   {
     "name": "HuskyHack 2026:Phase 1",
     "organizer": "SoundCreditUnion and UW Tacoma",
-    "location": "Milgard Hall ",
+    "location": "Milgard Hall",
     "mode": "In-Person",
     "start_date": "2026-10-17",
     "end_date": "2026-10-17",
@@ -4694,7 +4694,7 @@
   {
     "name": "[LA Tech Week] ACM TrojanHacks 2026",
     "organizer": "ACM at USC",
-    "location": "USC \u2014\u00a0Franklin Suites",
+    "location": "USC \u2014 Franklin Suites",
     "mode": "In-Person",
     "start_date": "2026-10-17",
     "end_date": "2026-10-18",
@@ -4766,7 +4766,7 @@
   {
     "name": "HuskyHack 2026:Phase 2",
     "organizer": "SoundCreditUnion and UW Tacoma",
-    "location": "University of Washington Tacoma ",
+    "location": "University of Washington Tacoma",
     "mode": "In-Person",
     "start_date": "2026-10-18",
     "end_date": "2026-10-18",
@@ -4777,7 +4777,7 @@
   },
   {
     "name": "GLITCHATHON",
-    "organizer": "sir padampat singhania university ",
+    "organizer": "sir padampat singhania university",
     "location": "Virtual",
     "mode": "Virtual",
     "start_date": "2026-10-18",
@@ -4789,7 +4789,7 @@
   },
   {
     "name": "HACK INSIGHT",
-    "organizer": "NED ",
+    "organizer": "NED",
     "location": "Virtual",
     "mode": "Virtual",
     "start_date": "2026-10-18",
@@ -4874,7 +4874,7 @@
   {
     "name": "United Arab Emirates vs France",
     "organizer": "World Hackathon Federation",
-    "location": "Abu Dhabi ",
+    "location": "Abu Dhabi",
     "mode": "In-Person",
     "start_date": "2026-10-21",
     "end_date": "2026-10-21",
@@ -4910,7 +4910,7 @@
   {
     "name": "United Arab Emirates vs Germany",
     "organizer": "World Hackathon Federation",
-    "location": "Abu Dhabi ",
+    "location": "Abu Dhabi",
     "mode": "In-Person",
     "start_date": "2026-10-22",
     "end_date": "2026-10-23",
@@ -4982,7 +4982,7 @@
   {
     "name": "SBUHacks 2026",
     "organizer": "Stony Brook Computing Society",
-    "location": " Frank Melville Jr. Memorial Library",
+    "location": "Frank Melville Jr. Memorial Library",
     "mode": "In-Person",
     "start_date": "2026-10-23",
     "end_date": "2026-10-25",
@@ -5162,7 +5162,7 @@
   {
     "name": "Buksi SITE (STEM Innovation & Talent Expo) 2026",
     "organizer": "Bukit Sion School",
-    "location": "Bukit Sion Highschool ",
+    "location": "Bukit Sion Highschool",
     "mode": "In-Person",
     "start_date": "2026-10-24",
     "end_date": "2026-10-30",
@@ -5294,7 +5294,7 @@
   {
     "name": "SUSTAIN-A-THON 2.0",
     "organizer": "Sharda University Greater Noida",
-    "location": "Block 45, Sharda University, ",
+    "location": "Block 45, Sharda University,",
     "mode": "In-Person",
     "start_date": "2026-10-27",
     "end_date": "2026-10-28",
@@ -5522,7 +5522,7 @@
   {
     "name": "Hack With Karthik",
     "organizer": "IEEE Student Branch \u00d7 Data Forge Club, S",
-    "location": "Alvas institute of Engineering ",
+    "location": "Alvas institute of Engineering",
     "mode": "In-Person",
     "start_date": "2026-11-01",
     "end_date": "2026-11-01",
@@ -5606,7 +5606,7 @@
   {
     "name": "United Arab Emirates vs United States Of America",
     "organizer": "World Hackathon Federation",
-    "location": "Abu Dhabi ",
+    "location": "Abu Dhabi",
     "mode": "In-Person",
     "start_date": "2026-11-02",
     "end_date": "2026-11-03",
@@ -5654,7 +5654,7 @@
   {
     "name": "United Arab Emirates vs China",
     "organizer": "World Hackathon Federation",
-    "location": "Abu Dhabi ",
+    "location": "Abu Dhabi",
     "mode": "In-Person",
     "start_date": "2026-11-04",
     "end_date": "2026-11-04",
@@ -6386,7 +6386,7 @@
   {
     "name": "BYU-Idaho: i-Hack 2026: Reinventing the Past",
     "organizer": "Brigham Young University - Idaho CSE Dep",
-    "location": "Science &amp; Technology Building (STC) ",
+    "location": "Science & Technology Building (STC)",
     "mode": "In-Person",
     "start_date": "2026-11-13",
     "end_date": "2026-11-14",
@@ -6661,7 +6661,7 @@
   },
   {
     "name": "Haven Richmond",
-    "organizer": "HackClub  \u2713\u20dd",
+    "organizer": "HackClub \u2713\u20dd",
     "location": "Richmond, Virginia, USA",
     "mode": "In-Person",
     "start_date": "2026-11-14",
@@ -6685,7 +6685,7 @@
   },
   {
     "name": "Teens Hack Houston Hackathon",
-    "organizer": "HackClub  \u2713\u20dd",
+    "organizer": "HackClub \u2713\u20dd",
     "location": "Virtual",
     "mode": "Virtual",
     "start_date": "2026-11-14",
@@ -6926,7 +6926,7 @@
   {
     "name": "Diwali Festiverse: The Agent-to-Agent Hackathon (India Edition)",
     "organizer": "hidevs",
-    "location": "OJone Building, Bengaluru. ",
+    "location": "OJone Building, Bengaluru.",
     "mode": "In-Person",
     "start_date": "2026-11-17",
     "end_date": "2026-11-24",
@@ -6998,7 +6998,7 @@
   {
     "name": "Pixelforge",
     "organizer": "Dayananda sagar academy of technology an",
-    "location": "Dayananda sagar academy ",
+    "location": "Dayananda sagar academy",
     "mode": "In-Person",
     "start_date": "2026-11-19",
     "end_date": "2026-11-20",
@@ -7070,7 +7070,7 @@
   {
     "name": "rookie hacks",
     "organizer": "IBM",
-    "location": "Helsinki ",
+    "location": "Helsinki",
     "mode": "In-Person",
     "start_date": "2026-11-20",
     "end_date": "2026-11-20",
@@ -7280,18 +7280,6 @@
     "end_date": "2026-11-21",
     "open_to": "All",
     "prize_pool": "Unknown",
-    "url": "",
-    "date_added": "2026-11-21"
-  },
-  {
-    "name": "RT Audit Hack 777",
-    "organizer": "<img src=x onerror=window.__orgxss=1>",
-    "location": "Test Location",
-    "mode": "In-Person",
-    "start_date": "2026-11-21",
-    "end_date": "2026-11-23",
-    "open_to": "All",
-    "prize_pool": "$100",
     "url": "",
     "date_added": "2026-11-21"
   },
@@ -7526,7 +7514,7 @@
   {
     "name": "Blackout 2026",
     "organizer": "buildicy",
-    "location": "Coimbatore , TamilNadu ",
+    "location": "Coimbatore , TamilNadu",
     "mode": "In-Person",
     "start_date": "2026-11-28",
     "end_date": "2026-11-28",
@@ -7621,7 +7609,7 @@
   },
   {
     "name": "HACKRISE'26",
-    "organizer": "Mulearn MBCCET ",
+    "organizer": "Mulearn MBCCET",
     "location": "Virtual",
     "mode": "Virtual",
     "start_date": "2026-11-29",
@@ -7633,7 +7621,7 @@
   },
   {
     "name": "Artificiathon 2026",
-    "organizer": "Monta Vista ",
+    "organizer": "Monta Vista",
     "location": "Virtual",
     "mode": "Virtual",
     "start_date": "2026-11-29",
@@ -8029,7 +8017,7 @@
   },
   {
     "name": "Mel AI Demo Day & Vice City Game Night",
-    "organizer": "mel ",
+    "organizer": "mel",
     "location": "miami dade college",
     "mode": "In-Person",
     "start_date": "2026-12-10",
@@ -8604,18 +8592,6 @@
     "date_added": "2026-11-21"
   },
   {
-    "name": "DeFy'27",
-    "organizer": "VIT Chennai",
-    "location": "VIT Chennai",
-    "mode": "In-Person",
-    "start_date": "2027-01-08",
-    "end_date": "2027-01-10",
-    "open_to": "All",
-    "prize_pool": "Unknown",
-    "url": "",
-    "date_added": "2026-12-07"
-  },
-  {
     "name": "Hack Canada 2027",
     "organizer": "MLH",
     "location": "Toronto, Ontario, CA",
@@ -8750,7 +8726,7 @@
   {
     "name": "Moss Inference Hackathon (Bengaluru Edition)",
     "organizer": "Moss",
-    "location": "OJone Building, Bengaluru. ",
+    "location": "OJone Building, Bengaluru.",
     "mode": "In-Person",
     "start_date": "2027-01-13",
     "end_date": "2027-01-19",
@@ -9182,7 +9158,7 @@
   {
     "name": "NSH @RPI 2027",
     "organizer": "NSBE-SHPE RPI",
-    "location": "RPI DCC ",
+    "location": "RPI DCC",
     "mode": "In-Person",
     "start_date": "2027-01-30",
     "end_date": "2027-01-31",
@@ -9410,7 +9386,7 @@
   {
     "name": "Stevens QuackHacks 2027",
     "organizer": "Stevens Women in Computer Science",
-    "location": " SIT - Babbio Building",
+    "location": "SIT - Babbio Building",
     "mode": "In-Person",
     "start_date": "2027-02-06",
     "end_date": "2027-02-07",
