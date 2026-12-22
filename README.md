@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->793 hackathons tracked<!-- /STATS -->
+<!-- STATS -->794 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -99,6 +99,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | PolyHacks 2027 | MLH | Montreal, Quebec, CA | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://polyhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=PolyHacks+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to PolyHacks 2027"></a> | Dec 18 |
 | RoseHack | MLH | Riverside, California, US | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://rosehackucr.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=RoseHack" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to RoseHack"></a> | Dec 16 |
 | TAMUhack 2027 | MLH | College Station, TX, US | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://th27.tamuhack.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TAMUhack+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TAMUhack 2027"></a> | Dec 13 |
+| Africa Digital ID Hackathon 2027 | Carnegie Mellon University Africa | Kigali Rwanda | In-Person | Jan 31 – Feb 1, 2027 | All | Unknown | <a href="https://africadigitalidhackathon2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Africa Digital ID Hackathon 2027"></a> | Dec 22 |
 | Texus 2027 | Unknown | Chennai, Tamil Nadu, India | In-Person | Jan 31, 2027 | All | Unknown | <a href="https://texus27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Texus 2027"></a> | Dec 12 |
 | HackTitan | IWU | Virtual | Virtual | Feb 2–4, 2027 | All | $10,000 | 🔒 | Nov 30 |
 | haxfinity | Unknown | Amal College of Advanced Studies, Nilambur, Myladi, Eranhimangad, Kerala, India | In-Person | Feb 4–5, 2027 | All | Unknown | <a href="https://haxfinity.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to haxfinity"></a> | Dec 12 |
