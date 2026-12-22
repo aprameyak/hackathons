@@ -54,7 +54,8 @@ def is_past(end_date: str) -> bool:
 
 
 def clean_text(value: str) -> str:
-    value = re.sub(r'<[^>]*>', '', html.unescape(value)).replace('<', '').replace('>', '')
+    value = re.sub(r'(?i)<br\s*/?>', ' ', html.unescape(value))
+    value = re.sub(r'</?[a-zA-Z][^>]*>', '', value).replace('<', '').replace('>', '')
     return ' '.join(value.split())
 
 
@@ -62,6 +63,8 @@ def add_hackathon(listings: list, entry: dict, seen: dict) -> bool:
     for key, value in entry.items():
         if key != 'url' and isinstance(value, str):
             entry[key] = clean_text(value)
+    if not entry.get('name'):
+        return False
     url_norm = normalize_url(entry.get('url', ''))
     name_key = entry.get('name', '').strip().lower()
     organizer_key = entry.get('organizer', '').strip().lower()
