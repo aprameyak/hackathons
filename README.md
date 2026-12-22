@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->794 hackathons tracked<!-- /STATS -->
+<!-- STATS -->795 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -88,6 +88,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | ElleHacks | MLH | North York, Ontario, CA | In-Person | Jan 29–31, 2027 | College | Unknown | <a href="https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ElleHacks"></a> | Dec 13 |
 | HackCelerate'27 | Unknown | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://hackcelerate27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackCelerate'27"></a> | Dec 14 |
 | HackHive | MLH | Oshawa, Ontario, CA | In-Person | Jan 29–31, 2027 | College | Unknown | <a href="https://www.hackhive.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackHive" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackHive"></a> | Dec 13 |
+| HackJNU5.0 | Unknown | JNU Convention Centre, JNU Ring Road, Jawaharlal Nehru University, New Delhi, Delhi, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://hackjnu5.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackJNU5.0"></a> | Dec 22 |
 | Hackpulse : The heist | Unknown | University of Engineering & Management (UEM), Jaipur, Jaipur, Rajasthan, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://hackpulse-the-heist.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hackpulse : The heist"></a> | Dec 16 |
 | Innerve 11.0 | Unknown | Army Institute of Technology, Alandi Road, Dighi, Pune, Maharashtra, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://innerve-11.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Innerve 11.0"></a> | Dec 12 |
 | Astrathon | Unknown | NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India | In-Person | Jan 30–31, 2027 | All | Unknown | <a href="https://astrathon.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Astrathon"></a> | Dec 20 |
