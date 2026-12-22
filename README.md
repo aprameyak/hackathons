@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->790 hackathons tracked<!-- /STATS -->
+<!-- STATS -->791 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -18,7 +18,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | NeuroAI Hackathon | NeuroAI Initiative | Virtual | Virtual | Dec 13–27, 2026 | All | $50 | 🔒 | Dec 12 |
 | Syntax Hacks 2026 | Syntax Hacks Team | Virtual | Virtual | Dec 14, 2026 – Jan 17, 2027 | All | Unknown | 🔒 | Nov 21 |
 | SKYVEX'27 | Unknown | Virtual | Virtual | Dec 15–28, 2026 | All | Unknown | <a href="https://skyvex.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to SKYVEX'27"></a> | Dec 16 |
-| hack55 | hack55 | Virtual | Virtual | Dec 18–21, 2026 | All | Unknown | 🔒 | Dec 3 |
 | CodeTheCure Winter Hackathon | CodeTheCure | Virtual | Virtual | Dec 19, 2026 – Jan 6, 2027 | All | Unknown | 🔒 | Nov 20 |
 | Cosmo Hacks 2026 | Cosmo Hacks | Virtual | Virtual | Dec 19, 2026 – Jan 18, 2027 | All | $146,805 | 🔒 | Nov 21 |
 | AI for Humanity | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 1 |
@@ -42,6 +41,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Interlake Programming Club 2026 Winter Hackathon | Interlake Programming Club | Interlake High School | In-Person | Jan 2–4, 2027 | All | Unknown | 🔒 | Dec 17 |
 | QTigerTraceX | School of Information Sciences | Chennai- tamilnadu | In-Person | Jan 2–4, 2027 | All | Unknown | 🔒 | Dec 17 |
 | Startup Sengal 2027 | Unknown | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India | In-Person | Jan 6–7, 2027 | All | Unknown | <a href="https://startup-sengal-2026.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Startup Sengal 2027"></a> | Dec 17 |
+| BrébeufHx 10.0 | MLH | Montreal, Quebec, CA | In-Person | Jan 8–9, 2027 | College | Unknown | <a href="https://brebeufhackathon.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Br%C3%A9beufHx+10.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to BrébeufHx 10.0"></a> | Dec 22 |
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | 🔒 | Nov 21 |
 | DeFy'27 | VIT Chennai | VIT Chennai | In-Person | Jan 8–10, 2027 | All | Unknown | 🔒 | Dec 7 |
 | Hack Canada 2027 | MLH | Toronto, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | <a href="https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Canada 2027"></a> | Dec 13 |
@@ -132,6 +132,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | --------- | --------- | -------- | ---- | ----- | ------- | ----- | ----- | ----- |
 | Vibe Code Animated Maps | Mappi Studio | South Plainfield Library | In-Person | Dec 20, 2026 | All | Unknown | 🔒 | Nov 15 |
 | OVO Hack 48 | Ovo Talent | Virtual | Virtual | Dec 18–20, 2026 | All | Unknown | 🔒 | Nov 16 |
+| hack55 | hack55 | Virtual | Virtual | Dec 18–21, 2026 | All | Unknown | 🔒 | Dec 3 |
 | HackPHHS 2026 Winter | None | Morris Plains, NJ, USA | In-Person | Dec 18, 2026 | All | Unknown | 🔒 | Dec 18 |
 | Chain Forge | Unknown | Virtual | Virtual | Dec 18–19, 2026 | All | Unknown | <a href="https://chain-forge.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Chain Forge"></a> | Dec 18 |
 | U-Tec Hackathon Gamma | United Technical College | Bharatpur-11, Chitwan | In-Person | Dec 17–18, 2026 | All | Unknown | 🔒 | Dec 5 |
