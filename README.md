@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->795 hackathons tracked<!-- /STATS -->
+<!-- STATS -->796 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -56,6 +56,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Moss Inference Hackathon (Bengaluru Edition) | Moss | OJone Building, Bengaluru. | In-Person | Jan 13–19, 2027 | All | Unknown | 🔒 | Dec 12 |
 | HackStorm 3.0: Sense, Think and Act | HackStorm | San Francisco, California, USA | In-Person | Jan 15–17, 2027 | All | $5,200 | 🔒 | Nov 21 |
 | Innovation AI | Butt Networks | Virtual | Virtual | Jan 15–22, 2027 | All | Unknown | 🔒 | Dec 9 |
+| Neighborhood Hacks: Accessibility Challenge 2027 | Neighborhood Hacks | Virtual | Virtual | Jan 15–19, 2027 | All | Unknown | <a href="https://neighborhood-hacks-access-27.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Neighborhood Hacks: Accessibility Challenge 2027"></a> | Dec 23 |
 | Techacks 5.0 | MLH | Rajpura, Punjab, IN | In-Person | Jan 15–16, 2027 | College | Unknown | <a href="https://techacks.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Techacks+5.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Techacks 5.0"></a> | Dec 13 |
 | uOttaHack 9 | MLH | Ottawa, Ontario , CA | In-Person | Jan 15–17, 2027 | College | Unknown | <a href="https://2027.uottahack.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=uOttaHack+9" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to uOttaHack 9"></a> | Dec 13 |
 | CruzHacks 2027 | CruzHacks | UC Santa Cruz - Stevenson Event Center | In-Person | Jan 16–17, 2027 | All | $80,000 | 🔒 | Dec 14 |
