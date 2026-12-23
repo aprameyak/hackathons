@@ -28,7 +28,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Global Mathematical Modeling & Innovation Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 19 |
 | checkpoint x lineage — unfinished business | Checkpoint | Virtual | Virtual | Dec 21–27, 2026 | All | Unknown | 🔒 | Dec 14 |
 | Agora Edtech Sprint (HCM) | VisionTech | Vietnam | In-Person | Dec 22–28, 2026 | All | $8,000 | 🔒 | Dec 14 |
-| Larpathon | Ronak Sarda | Virtual | Virtual | Dec 22, 2026 | All | Unknown | 🔒 | Dec 14 |
 | 12 days of AI | Westwood AI Club | Virtual | Virtual | Dec 25, 2026 – Jan 14, 2027 | All | Unknown | 🔒 | Dec 14 |
 | ETHChiangmai & Longevity Hackathon 2026 | Unknown | 4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand | In-Person | Dec 26–27, 2026 | All | Unknown | <a href="https://chiangmai.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ETHChiangmai & Longevity Hackathon 2026"></a> | Dec 12 |
 | HackTheCure | HackTheCure | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | 🔒 | Nov 16 |
@@ -81,7 +80,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | JerseyJam | NJhackers | Virtual | Virtual | Jan 23–30, 2027 | All | $1,000 | 🔒 | Dec 20 |
 | DevNexus Vidisha | Unknown | V V NATU COMPUTER CENTER, SATI Campus, Vidisha, Madhya Pradesh, India | In-Person | Jan 24, 2027 | All | Unknown | <a href="https://devnexus-3.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DevNexus Vidisha"></a> | Dec 15 |
 | Hack Nexus 2027 | Unknown | Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India | In-Person | Jan 24, 2027 | All | $100 | <a href="https://hack-nexus.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Nexus 2027"></a> | Dec 12 |
-| Larpable Pitch Competition | Larpable | Virtual | Virtual | Jan 25 – Feb 1, 2027 | All | $150 | <a href="https://larpable-pitch-competition.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Larpable Pitch Competition"></a> | Dec 22 |
+| Larpable Pitch Competition | Larpable | Virtual | Virtual | Jan 25 – Feb 1, 2027 | All | $150 | 🔒 | Dec 22 |
 | SunnyHacks Jan 2027 | SunnyHacks | Virtual | Virtual | Jan 25 – Feb 1, 2027 | All | Unknown | 🔒 | Nov 29 |
 | Build for Illinois 2027 | School of Information Sciences | iSchool Hub, 4th Floor | In-Person | Jan 29–31, 2027 | All | $2,500 | 🔒 | Dec 15 |
 | ElleHacks | MLH | North York, Ontario, CA | In-Person | Jan 29–31, 2027 | College | Unknown | <a href="https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ElleHacks"></a> | Dec 13 |
@@ -99,7 +98,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | PolyHacks 2027 | MLH | Montreal, Quebec, CA | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://polyhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=PolyHacks+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to PolyHacks 2027"></a> | Dec 18 |
 | RoseHack | MLH | Riverside, California, US | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://rosehackucr.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=RoseHack" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to RoseHack"></a> | Dec 16 |
 | TAMUhack 2027 | MLH | College Station, TX, US | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://th27.tamuhack.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TAMUhack+2027" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TAMUhack 2027"></a> | Dec 13 |
-| Africa Digital ID Hackathon 2027 | Carnegie Mellon University Africa | Kigali Rwanda | In-Person | Jan 31 – Feb 1, 2027 | All | Unknown | <a href="https://africadigitalidhackathon2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Africa Digital ID Hackathon 2027"></a> | Dec 22 |
+| Africa Digital ID Hackathon 2027 | Carnegie Mellon University Africa | Kigali Rwanda | In-Person | Jan 31 – Feb 1, 2027 | All | Unknown | 🔒 | Dec 22 |
 | Texus 2027 | Unknown | Chennai, Tamil Nadu, India | In-Person | Jan 31, 2027 | All | Unknown | <a href="https://texus27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Texus 2027"></a> | Dec 12 |
 | HackTitan | IWU | Virtual | Virtual | Feb 2–4, 2027 | All | $10,000 | 🔒 | Nov 30 |
 | haxfinity | Unknown | Amal College of Advanced Studies, Nilambur, Myladi, Eranhimangad, Kerala, India | In-Person | Feb 4–5, 2027 | All | Unknown | <a href="https://haxfinity.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to haxfinity"></a> | Dec 12 |
@@ -134,6 +133,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 <!-- TABLE_START past -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
 | --------- | --------- | -------- | ---- | ----- | ------- | ----- | ----- | ----- |
+| Larpathon | Ronak Sarda | Virtual | Virtual | Dec 22, 2026 | All | Unknown | 🔒 | Dec 14 |
 | Vibe Code Animated Maps | Mappi Studio | South Plainfield Library | In-Person | Dec 20, 2026 | All | Unknown | 🔒 | Nov 15 |
 | OVO Hack 48 | Ovo Talent | Virtual | Virtual | Dec 18–20, 2026 | All | Unknown | 🔒 | Nov 16 |
 | hack55 | hack55 | Virtual | Virtual | Dec 18–21, 2026 | All | Unknown | 🔒 | Dec 3 |
