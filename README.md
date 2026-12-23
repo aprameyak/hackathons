@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->796 hackathons tracked<!-- /STATS -->
+<!-- STATS -->797 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -125,6 +125,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | checkpoint journeys — hanoi | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://hanoi.checkpointhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to checkpoint journeys — hanoi"></a> | Nov 11 |
 | Earth Hacks 2027 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://earthhacks.dev" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Earth Hacks 2027"></a> | Nov 13 |
 | EvoHacks II | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://evohacks.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to EvoHacks II"></a> | Nov 17 |
+| FIrebird Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://ahs.phoenixbot.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to FIrebird Hacks"></a> | Dec 23 |
 | Hack The Rex | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hacktherex.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack The Rex"></a> | Nov 17 |
 | NextGen STEM Hackathon | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.nextgenstem.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to NextGen STEM Hackathon"></a> | Dec 4 |
 | UnlockedHacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://unlockedhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to UnlockedHacks"></a> | Nov 10 |
