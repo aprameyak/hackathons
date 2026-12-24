@@ -9228,6 +9228,18 @@
     "date_added": "2026-12-22"
   },
   {
+    "name": "Playzy Games Hackathon",
+    "organizer": "Playzy",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2027-01-29",
+    "end_date": "2027-02-04",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://playzy-games-hackathon.devpost.com/",
+    "date_added": "2026-12-24"
+  },
+  {
     "name": "NSH @RPI 2027",
     "organizer": "NSBE-SHPE RPI",
     "location": "RPI DCC",

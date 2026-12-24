@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->801 hackathons tracked<!-- /STATS -->
+<!-- STATS -->802 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -94,6 +94,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | HackJNU5.0 | Unknown | JNU Convention Centre, JNU Ring Road, Jawaharlal Nehru University, New Delhi, Delhi, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://hackjnu5.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackJNU5.0"></a> | Dec 22 |
 | Hackpulse : The heist | Unknown | University of Engineering & Management (UEM), Jaipur, Jaipur, Rajasthan, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://hackpulse-the-heist.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hackpulse : The heist"></a> | Dec 16 |
 | Innerve 11.0 | Unknown | Army Institute of Technology, Alandi Road, Dighi, Pune, Maharashtra, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://innerve-11.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Innerve 11.0"></a> | Dec 12 |
+| Playzy Games Hackathon | Playzy | Virtual | Virtual | Jan 29 – Feb 4, 2027 | All | Unknown | <a href="https://playzy-games-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Playzy Games Hackathon"></a> | Dec 24 |
 | Astrathon | Unknown | NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India | In-Person | Jan 30–31, 2027 | All | Unknown | <a href="https://astrathon.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Astrathon"></a> | Dec 20 |
 | Code for Change | MLH | Gainesville, Florida, US | In-Person | Jan 30–31, 2027 | College | Unknown | <a href="https://code-4-change.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Code+for+Change" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Code for Change"></a> | Dec 13 |
 | H.A.R.D. Hack 2027 | HKN (Eta Kappa Nu) | University of California - Jacobs Hall | In-Person | Jan 30–31, 2027 | All | $300 | 🔒 | Nov 28 |
