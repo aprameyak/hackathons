@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->802 hackathons tracked<!-- /STATS -->
+<!-- STATS -->803 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -124,6 +124,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | doubleSlash 5.0 | Unknown | School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India | In-Person | Feb 27–28, 2027 | All | Unknown | <a href="https://doubleslash5.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to doubleSlash 5.0"></a> | Dec 12 |
 | RECKON 8.0 | Unknown | Unknown | In-Person | Feb 27–28, 2027 | All | Unknown | <a href="https://reckon8.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to RECKON 8.0"></a> | Dec 23 |
 | Electrothon 9.0 | Unknown | National Institute of Technology, Hamirpur (NIT - Hamirpur), NIT, Hamirpur, Himachal Pradesh, India | In-Person | Mar 5–7, 2027 | All | Unknown | <a href="https://electrothon-9.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Electrothon 9.0"></a> | Dec 16 |
+| DAY ZERO 2027 | Unknown | Amrita Vishwa Vidyapeetham, Amritapuri, Amritapuri, Vallikavu, Clappana, Keralam, India | In-Person | Mar 6–7, 2027 | All | Unknown | <a href="https://day-zero27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DAY ZERO 2027"></a> | Dec 24 |
 | Diversion 2k27 | Unknown | IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India | In-Person | Mar 6–7, 2027 | All | Unknown | 🔒 | Dec 12 |
 | Binary v3 | Unknown | Kalyani Government Engineering College, College Road, University Of Kalyani, Kalyani, West Bengal, India | In-Person | Mar 13–14, 2027 | All | Unknown | <a href="https://binary-v3.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Binary v3"></a> | Dec 22 |
 | Touch Some Grass | Unknown | Chennai, Tamil Nadu, India | In-Person | Mar 28–30, 2027 | All | Unknown | <a href="https://touch-some-grass.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Touch Some Grass"></a> | Dec 12 |
