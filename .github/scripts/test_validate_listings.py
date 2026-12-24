@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from validate_listings import validate_duplicate_names, validate_duplicate_urls
+from validate_listings import VALID_OPEN_TO, validate_duplicate_names, validate_duplicate_urls, validate_entry
 
 
 def listing(name, url, start=''):
@@ -21,6 +21,17 @@ def listing(name, url, start=''):
         'url': url,
         'date_added': '2026-01-01',
     }
+
+
+class OpenToTest(unittest.TestCase):
+    def test_open_to_values(self):
+        for value in VALID_OPEN_TO:
+            row = dict(listing('Hack', ''), open_to=value)
+            self.assertFalse(any('open_to' in str(v) for v in validate_entry(row)), value)
+
+    def test_unknown_open_to_is_rejected(self):
+        row = dict(listing('Hack', ''), open_to='Adults')
+        self.assertTrue(any('invalid open_to' in str(v) for v in validate_entry(row)))
 
 
 class DuplicateListingsTest(unittest.TestCase):
