@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->799 hackathons tracked<!-- /STATS -->
+<!-- STATS -->800 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -80,6 +80,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | iNTUition V13.0 | IEEE NTU Student Branch | Virtual | Virtual | Jan 22–23, 2027 | All | $4,600 | 🔒 | Dec 16 |
 | LNMHacks 9.0 | MLH | Jaipur, Rajasthan, IN | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://lnmhacks.live/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=LNMHacks+9.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to LNMHacks 9.0"></a> | Dec 21 |
 | TechNova | MLH | Waterloo, Ontario, CA | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TechNova"></a> | Dec 13 |
+| CODE RED 5.0 Designathon | Encode | Jaipur | In-Person | Jan 23–24, 2027 | All | Unknown | <a href="https://code-red-5-0-designathon-32467.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to CODE RED 5.0 Designathon"></a> | Dec 24 |
 | JerseyJam | NJhackers | Virtual | Virtual | Jan 23–30, 2027 | All | $1,000 | 🔒 | Dec 20 |
 | DevNexus Vidisha | Unknown | V V NATU COMPUTER CENTER, SATI Campus, Vidisha, Madhya Pradesh, India | In-Person | Jan 24, 2027 | All | Unknown | <a href="https://devnexus-3.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DevNexus Vidisha"></a> | Dec 15 |
 | Hack Nexus 2027 | Unknown | Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India | In-Person | Jan 24, 2027 | All | $100 | <a href="https://hack-nexus.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Nexus 2027"></a> | Dec 12 |
