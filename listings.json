@@ -8724,6 +8724,18 @@
     "date_added": "2026-12-15"
   },
   {
+    "name": "Flat Hack",
+    "organizer": "Unknown",
+    "location": "Noida, Uttar Pradesh, India",
+    "mode": "In-Person",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "open_to": "All",
+    "prize_pool": "$100",
+    "url": "https://flat-hack.devfolio.co",
+    "date_added": "2026-12-24"
+  },
+  {
     "name": "AI-Agentathon",
     "organizer": "Students in AI",
     "location": "Sri Eshwar College of Engineering",
