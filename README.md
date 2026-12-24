@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->797 hackathons tracked<!-- /STATS -->
+<!-- STATS -->798 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -53,6 +53,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Students in AI Build Challenge | Students in AI | Virtual | Virtual | Jan 9 – Feb 1, 2027 | All | Unknown | 🔒 | Dec 10 |
 | Winter of Code 6.0 | Unknown | Unknown | In-Person | Jan 9–19, 2027 | All | Unknown | <a href="https://woc6.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Winter of Code 6.0"></a> | Dec 12 |
 | AI-Agentathon | Students in AI | Sri Eshwar College of Engineering | In-Person | Jan 12–18, 2027 | All | $375 | 🔒 | Dec 11 |
+| CODE RED 5.0 | ACIC-VGU Foundation | Jaipur, India | In-Person | Jan 13–17, 2027 | All | Unknown | <a href="https://code-red-5-0-32464.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to CODE RED 5.0"></a> | Dec 24 |
 | Moss Inference Hackathon (Bengaluru Edition) | Moss | OJone Building, Bengaluru. | In-Person | Jan 13–19, 2027 | All | Unknown | 🔒 | Dec 12 |
 | HackStorm 3.0: Sense, Think and Act | HackStorm | San Francisco, California, USA | In-Person | Jan 15–17, 2027 | All | $5,200 | 🔒 | Nov 21 |
 | Innovation AI | Butt Networks | Virtual | Virtual | Jan 15–22, 2027 | All | Unknown | 🔒 | Dec 9 |
