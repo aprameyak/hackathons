@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->803 hackathons tracked<!-- /STATS -->
+<!-- STATS -->804 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -72,6 +72,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | nwHacks 2027 | nwPlus | UBC LSI Life Sciences Institute | In-Person | Jan 16–17, 2027 | All | Unknown | 🔒 | Nov 23 |
 | PeakHacks 2027 | Unknown | Hamirpur, Himachal Pradesh, India | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://peakhacks-2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to PeakHacks 2027"></a> | Dec 12 |
 | QWER Hacks | MLH | Los Angeles, CA, US | In-Person | Jan 16–17, 2027 | College | Unknown | <a href="https://www.qwerhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=QWER+Hacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to QWER Hacks"></a> | Dec 13 |
+| Stupid Ideas Hackathon (NYC W27) | stupid ideas hackathon | New York, NY, USA | In-Person | Jan 17, 2027 | All | $375 | <a href="https://stupideas-nyc-w27.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Stupid Ideas Hackathon (NYC W27)"></a> | Dec 26 |
 | Boilermake XIV | MLH | West Lafayette, Indiana, US | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://boilermake.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Boilermake+XIV" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Boilermake XIV"></a> | Dec 13 |
 | HACK 6.0 | Unknown | NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hack-1736.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK 6.0"></a> | Dec 12 |
 | HACK WITH GDG S4 | Unknown | K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hack-with-gdg-s4.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK WITH GDG S4"></a> | Dec 12 |
@@ -134,7 +135,6 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | FIrebird Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://ahs.phoenixbot.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to FIrebird Hacks"></a> | Dec 23 |
 | Hack The Rex | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hacktherex.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack The Rex"></a> | Nov 17 |
 | NextGen STEM Hackathon | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.nextgenstem.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to NextGen STEM Hackathon"></a> | Dec 4 |
-| UnlockedHacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://unlockedhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to UnlockedHacks"></a> | Nov 10 |
 <!-- TABLE_END listings -->
 
 ## Past hackathons
@@ -303,6 +303,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Unfair Weekend 2026 | ISM University | ISM University, Vilnius | In-Person | Nov 12–14, 2026 | All | Unknown | 🔒 | Nov 9 |
 | Deltahacks X Backboard.io | DeltaHacks | Marinucci Entrepreneurial Bridge | In-Person | Nov 12, 2026 | All | Unknown | 🔒 | Nov 12 |
 | CodeCoogs x CenterPoint Hackathon | CenterPoint | University of Houston PGH/Student Center | In-Person | Nov 12–13, 2026 | All | Unknown | 🔒 | Nov 12 |
+| UnlockedHacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://unlockedhacks.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to UnlockedHacks"></a> | Nov 10 |
 | The Atomiq Hackathon \| Qiskit Fall Fest 2026 at IEM | Institute of Engineering & Management | Virtual | Virtual | Nov 10–11, 2026 | All | Unknown | 🔒 | Oct 24 |
 | CRC Hacks | Programming and Coders Club | Virtual | Virtual | Nov 9–17, 2026 | All | Unknown | 🔒 | Nov 7 |
 | DataJam 2026 | SFU Data Science Student Society | Virtual | Virtual | Nov 9–15, 2026 | All | Unknown | 🔒 | Nov 8 |
