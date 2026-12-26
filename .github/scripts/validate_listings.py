@@ -10,7 +10,7 @@ LISTINGS_FILE = Path('listings.json')
 VALID_MODES = {'In-Person', 'Virtual', 'Hybrid'}
 VALID_OPEN_TO = {'College', 'High School', 'All', 'Grad'}
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
-PRIZE_RE = re.compile(r'^[$€£¥₹][\d,]+$|^Unknown$')
+PRIZE_RE = re.compile(r'^[$€£¥₹]\d[\d,]*$|^Unknown$')
 
 
 def validate_entry(entry: dict) -> list:
