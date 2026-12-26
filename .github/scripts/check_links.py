@@ -13,7 +13,7 @@ README_FILE = Path('README.md')
 REQUEST_DELAY = 0.75
 REQUEST_TIMEOUT = 12
 
-SKIP_DOMAINS = []
+SKIP_DOMAINS = ['linkedin.com', 'instagram.com', 'facebook.com', 'twitter.com']
 
 
 def skip_domain(url: str) -> bool:
