@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->804 hackathons tracked<!-- /STATS -->
+<!-- STATS -->805 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -40,6 +40,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | FrostByte | Vraelis | Virtual | Virtual | Jan 2–10, 2027 | All | $500 | 🔒 | Dec 3 |
 | Interlake Programming Club 2026 Winter Hackathon | Interlake Programming Club | Interlake High School | In-Person | Jan 2–4, 2027 | All | Unknown | 🔒 | Dec 17 |
 | QTigerTraceX | School of Information Sciences | Chennai- tamilnadu | In-Person | Jan 2–4, 2027 | All | Unknown | 🔒 | Dec 17 |
+| Incursion of Coders -Hackathon (8 Hour) | Unknown | School Of Engineering And Technology, Samrat Vikramaditya Vishwavidyalaya Ujjain, Dewas Rd, opp. Petrol Pump University Campus, Vikram University, Ujjain, Madhya Pradesh, India | In-Person | Jan 4, 2027 | All | $25 | <a href="https://incursion-of-coders-hackathon-hour.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Incursion of Coders -Hackathon (8 Hour)"></a> | Dec 26 |
 | Startup Sengal 2027 | Unknown | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India | In-Person | Jan 6–7, 2027 | All | Unknown | <a href="https://startup-sengal-2026.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Startup Sengal 2027"></a> | Dec 17 |
 | BrébeufHx 10.0 | MLH | Montreal, Quebec, CA | In-Person | Jan 8–9, 2027 | College | Unknown | <a href="https://brebeufhackathon.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Br%C3%A9beufHx+10.0" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to BrébeufHx 10.0"></a> | Dec 22 |
 | checkpoint 1 — games for good | Checkpoint | Virtual | Virtual | Jan 8–10, 2027 | All | $11,960 | 🔒 | Nov 21 |
