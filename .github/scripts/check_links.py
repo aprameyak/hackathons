@@ -4,6 +4,7 @@ import json
 import subprocess
 import time
 from pathlib import Path
+from urllib.parse import urlparse
 
 import requests
 
@@ -17,7 +18,8 @@ SKIP_DOMAINS = ['linkedin.com', 'instagram.com', 'facebook.com', 'twitter.com']
 
 
 def skip_domain(url: str) -> bool:
-    return any(d in url for d in SKIP_DOMAINS)
+    host = urlparse(url).hostname or ''
+    return any(host == d or host.endswith('.' + d) for d in SKIP_DOMAINS)
 
 
 def check_url(url: str) -> bool:
