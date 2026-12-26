@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->805 hackathons tracked<!-- /STATS -->
+<!-- STATS -->806 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -28,6 +28,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Global Mathematical Modeling & Innovation Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 19 |
 | checkpoint x lineage — unfinished business | Checkpoint | Virtual | Virtual | Dec 21–27, 2026 | All | Unknown | 🔒 | Dec 14 |
 | Agora Edtech Sprint (HCM) | VisionTech | Vietnam | In-Person | Dec 22–28, 2026 | All | $8,000 | 🔒 | Dec 14 |
+| UEC BuildFest Hackathon 2027 | Unknown | Virtual | Virtual | Dec 24, 2026 – Jan 3, 2027 | All | Unknown | <a href="https://uec-buildfest.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to UEC BuildFest Hackathon 2027"></a> | Dec 26 |
 | 12 days of AI | Westwood AI Club | Virtual | Virtual | Dec 25, 2026 – Jan 14, 2027 | All | Unknown | 🔒 | Dec 14 |
 | ETHChiangmai & Longevity Hackathon 2026 | Unknown | 4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand | In-Person | Dec 26–27, 2026 | All | Unknown | <a href="https://chiangmai.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ETHChiangmai & Longevity Hackathon 2026"></a> | Dec 12 |
 | HackTheCure | HackTheCure | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | 🔒 | Nov 16 |
