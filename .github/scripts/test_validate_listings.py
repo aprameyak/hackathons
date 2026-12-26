@@ -43,6 +43,7 @@ class DuplicateListingsTest(unittest.TestCase):
         for prize in ('$1,000', '€5,000', '£500', '¥100,000', '₹50,000', 'Unknown'):
             self.assertEqual(prize_errors(prize), [], prize)
         self.assertTrue(prize_errors('1000 EUR'))
+        self.assertTrue(prize_errors('€,,,'))
 
     def test_duplicate_name_same_start(self):
         rows = [
