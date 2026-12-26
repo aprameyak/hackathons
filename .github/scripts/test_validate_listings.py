@@ -35,6 +35,15 @@ class OpenToTest(unittest.TestCase):
 
 
 class DuplicateListingsTest(unittest.TestCase):
+    def test_prize_currencies(self):
+        def prize_errors(prize):
+            row = dict(listing('Hack', ''), prize_pool=prize)
+            return [v for v in validate_entry(row) if 'prize_pool' in str(v)]
+
+        for prize in ('$1,000', '€5,000', '£500', '¥100,000', '₹50,000', 'Unknown'):
+            self.assertEqual(prize_errors(prize), [], prize)
+        self.assertTrue(prize_errors('1000 EUR'))
+
     def test_duplicate_name_same_start(self):
         rows = [
             listing('Spring Hack', 'https://example.com/a', '2027-03-01'),
