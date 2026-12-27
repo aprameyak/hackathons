@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->807 hackathons tracked<!-- /STATS -->
+<!-- STATS -->808 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -34,6 +34,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | VentureForge: Winter Break Startup Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | 🔒 | Dec 24 |
 | hack-mas | Unknown | Virtual | Virtual | Dec 29–30, 2026 | All | Unknown | <a href="https://hack-mas.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to hack-mas"></a> | Dec 20 |
 | evensonarisnord | HoustonHacks2026 | Virtual | Virtual | Dec 31, 2026 | All | $150 | 🔒 | Nov 15 |
+| HorizonFest 2027 | Unknown | Biratnagar International College, Brikuti Marg, Biratnagar, Koshi Province, Nepal | In-Person | Jan 1–2, 2027 | All | Unknown | <a href="https://horizonfest2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HorizonFest 2027"></a> | Dec 27 |
 | Interloop AI Hackathon | Interloop Consulting | Delhi NCR | In-Person | Jan 1–7, 2027 | All | Unknown | 🔒 | Dec 4 |
 | MOROCCO DEV CHALLENGE 2027 | Independent Student Organizer | Virtual | Virtual | Jan 1–8, 2027 | All | Unknown | 🔒 | Dec 1 |
 | Steel City Codes Healthcare Hackathon | Steel City Codes | Virtual | Virtual | Jan 1–15, 2027 | All | Unknown | 🔒 | Nov 24 |
