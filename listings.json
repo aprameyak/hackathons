@@ -9276,6 +9276,18 @@
     "date_added": "2026-12-24"
   },
   {
+    "name": "Speed Demon II: Golden Gate Grand Prix",
+    "organizer": "Hackathon Raptors",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2027-01-29",
+    "end_date": "2027-02-01",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://speeddemon.dev/2027",
+    "date_added": "2026-12-27"
+  },
+  {
     "name": "NSH @RPI 2027",
     "organizer": "NSBE-SHPE RPI",
     "location": "RPI DCC",
