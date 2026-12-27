@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->808 hackathons tracked<!-- /STATS -->
+<!-- STATS -->809 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -131,6 +131,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | DAY ZERO 2027 | Unknown | Amrita Vishwa Vidyapeetham, Amritapuri, Amritapuri, Vallikavu, Clappana, Keralam, India | In-Person | Mar 6–7, 2027 | All | Unknown | <a href="https://day-zero27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DAY ZERO 2027"></a> | Dec 24 |
 | Diversion 2k27 | Unknown | IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India | In-Person | Mar 6–7, 2027 | All | Unknown | 🔒 | Dec 12 |
 | Binary v3 | Unknown | Kalyani Government Engineering College, College Road, University Of Kalyani, Kalyani, West Bengal, India | In-Person | Mar 13–14, 2027 | All | Unknown | <a href="https://binary-v3.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Binary v3"></a> | Dec 22 |
+| CUREX 2K27 National-Level Hackathon | Unknown | Virtual | Virtual | Mar 25–27, 2027 | All | Unknown | <a href="https://curex-2k27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to CUREX 2K27 National-Level Hackathon"></a> | Dec 27 |
 | Touch Some Grass | Unknown | Chennai, Tamil Nadu, India | In-Person | Mar 28–30, 2027 | All | Unknown | <a href="https://touch-some-grass.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Touch Some Grass"></a> | Dec 12 |
 | Earth Hacks 2027 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://earthhacks.dev" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Earth Hacks 2027"></a> | Nov 13 |
 | EvoHacks II | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://evohacks.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to EvoHacks II"></a> | Nov 17 |
