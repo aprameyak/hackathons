@@ -467,3 +467,12 @@ hackathons:
     location: Chennai, Tamil Nadu, India
     mode: In-Person
     open_to: All
+
+  - name: "Speed Demon II: Golden Gate Grand Prix"
+    organizer: Hackathon Raptors
+    url: https://speeddemon.dev/2027/
+    location: Virtual
+    mode: Virtual
+    open_to: All
+    start_date: "2027-01-29"
+    end_date: "2027-02-01"
