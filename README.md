@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->812 hackathons tracked<!-- /STATS -->
+<!-- STATS -->813 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -70,6 +70,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | PeakHacks 2027 | Unknown | Hamirpur, Himachal Pradesh, India | In-Person | Jan 16–17, 2027 | All | Unknown | <a href="https://peakhacks-2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to PeakHacks 2027"></a> | Dec 12 |
 | QWER Hacks | MLH | Los Angeles, CA, US | In-Person | Jan 16–17, 2027 | College | Unknown | <a href="https://www.qwerhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=QWER+Hacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to QWER Hacks"></a> | Dec 13 |
 | Stupid Ideas Hackathon (NYC W27) | stupid ideas hackathon | New York, NY, USA | In-Person | Jan 17, 2027 | All | $375 | 🔒 | Dec 26 |
+| Hack the Concrete Jungle: Detroit — Mobility + Manufacturing | hack the concrete jungle | Hybrid: Detroit + Online (pending) | Hybrid | Jan 18–24, 2027 | All | Unknown | <a href="https://htcj-detroit.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack the Concrete Jungle: Detroit — Mobility + Manufacturing"></a> | Dec 28 |
 | Boilermake XIV | MLH | West Lafayette, Indiana, US | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://boilermake.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Boilermake+XIV" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Boilermake XIV"></a> | Dec 13 |
 | HACK 6.0 | Unknown | NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hack-1736.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK 6.0"></a> | Dec 12 |
 | HACK WITH GDG S4 | Unknown | K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India | In-Person | Jan 22–24, 2027 | All | Unknown | <a href="https://hack-with-gdg-s4.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK WITH GDG S4"></a> | Dec 12 |
