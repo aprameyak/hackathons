@@ -471,13 +471,18 @@ def scrape_hackclub() -> list:
             else:
                 mode = 'In-Person'
 
+            start_el = card.select_one('[itemprop="startDate"]')
+            end_el = card.select_one('[itemprop="endDate"]')
+            start_date = (start_el.get('content', '') if start_el else '')[:10]
+            end_date = (end_el.get('content', '') if end_el else '')[:10] or start_date
+
             results.append({
                 'name': name,
                 'organizer': 'Hack Club',
                 'location': location,
                 'mode': mode,
-                'start_date': '',
-                'end_date': '',
+                'start_date': start_date,
+                'end_date': end_date,
                 'open_to': 'High School',
                 'prize_pool': 'Unknown',
                 'url': href,
