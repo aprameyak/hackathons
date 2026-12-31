@@ -9814,5 +9814,17 @@
     "prize_pool": "Unknown",
     "url": "https://touch-some-grass.devfolio.co",
     "date_added": "2026-12-12"
+  },
+  {
+    "name": "Susegad Sprint 2027",
+    "organizer": "Unknown",
+    "location": "Virtual",
+    "mode": "Virtual",
+    "start_date": "2027-04-21",
+    "end_date": "2027-05-14",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://susegad-sprint-1.devfolio.co",
+    "date_added": "2026-12-31"
   }
 ]

@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->818 hackathons tracked<!-- /STATS -->
+<!-- STATS -->819 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -131,6 +131,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | DUHacks 6.0 | Unknown | Unknown | In-Person | Mar 13–14, 2027 | All | Unknown | <a href="https://duhacks6.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DUHacks 6.0"></a> | Dec 29 |
 | CUREX 2K27 National-Level Hackathon | Unknown | Virtual | Virtual | Mar 25–27, 2027 | All | Unknown | <a href="https://curex-2k27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to CUREX 2K27 National-Level Hackathon"></a> | Dec 27 |
 | Touch Some Grass | Unknown | Chennai, Tamil Nadu, India | In-Person | Mar 28–30, 2027 | All | Unknown | <a href="https://touch-some-grass.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Touch Some Grass"></a> | Dec 12 |
+| Susegad Sprint 2027 | Unknown | Virtual | Virtual | Apr 21 – May 14, 2027 | All | Unknown | <a href="https://susegad-sprint-1.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Susegad Sprint 2027"></a> | Dec 31 |
 | EvoHacks II | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://evohacks.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to EvoHacks II"></a> | Nov 17 |
 | FIrebird Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://ahs.phoenixbot.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to FIrebird Hacks"></a> | Dec 23 |
 | Hack The Rex | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hacktherex.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack The Rex"></a> | Nov 17 |
