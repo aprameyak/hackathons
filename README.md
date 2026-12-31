@@ -18,12 +18,10 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | CodeTheCure Winter Hackathon | CodeTheCure | Virtual | Virtual | Dec 19, 2026 – Jan 6, 2027 | All | Unknown | 🔒 | Nov 20 |
 | Cosmo Hacks 2026 | Cosmo Hacks | Virtual | Virtual | Dec 19, 2026 – Jan 18, 2027 | All | $146,805 | 🔒 | Nov 21 |
 | AQX Sports Analytics Data Bowl 5.0 | Devpost | Virtual | Virtual | Dec 20, 2026 – Jan 5, 2027 | All | Unknown | 🔒 | Dec 20 |
-| CrackleHacks | Deific Studios | Virtual | Virtual | Dec 20–30, 2026 | All | $20 | 🔒 | Nov 25 |
 | UEC BuildFest Hackathon 2027 | Unknown | Virtual | Virtual | Dec 24, 2026 – Jan 3, 2027 | All | Unknown | <a href="https://uec-buildfest.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to UEC BuildFest Hackathon 2027"></a> | Dec 26 |
 | 12 days of AI | Westwood AI Club | Virtual | Virtual | Dec 25, 2026 – Jan 14, 2027 | All | Unknown | 🔒 | Dec 14 |
 | HackTheCure | HackTheCure | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | 🔒 | Nov 16 |
 | VentureForge: Winter Break Startup Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | 🔒 | Dec 24 |
-| hack-mas | Unknown | Virtual | Virtual | Dec 29–30, 2026 | All | Unknown | <a href="https://hack-mas.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to hack-mas"></a> | Dec 20 |
 | evensonarisnord | HoustonHacks2026 | Virtual | Virtual | Dec 31, 2026 | All | $150 | 🔒 | Nov 15 |
 | HorizonFest 2027 | Unknown | Biratnagar International College, Brikuti Marg, Biratnagar, Koshi Province, Nepal | In-Person | Jan 1–2, 2027 | All | Unknown | <a href="https://horizonfest2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HorizonFest 2027"></a> | Dec 27 |
 | Interloop AI Hackathon | Interloop Consulting | Delhi NCR | In-Person | Jan 1–7, 2027 | All | Unknown | 🔒 | Dec 4 |
@@ -86,7 +84,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hack Nexus 2027 | Unknown | Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India | In-Person | Jan 24, 2027 | All | $100 | <a href="https://hack-nexus.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Nexus 2027"></a> | Dec 12 |
 | Larpable Pitch Competition | Larpable | Virtual | Virtual | Jan 25 – Feb 1, 2027 | All | $150 | 🔒 | Dec 22 |
 | SunnyHacks Jan 2027 | SunnyHacks | Virtual | Virtual | Jan 25 – Feb 1, 2027 | All | Unknown | 🔒 | Nov 29 |
-| HTCJ Fashion Tech Hackathon | hack the concrete jungle | Los Angeles — venue TBA | In-Person | Jan 28, 2027 | All | Unknown | <a href="https://htcj-fashion-tech-hackathon.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HTCJ Fashion Tech Hackathon"></a> | Dec 30 |
+| HTCJ Fashion Tech Hackathon | hack the concrete jungle | Los Angeles — venue TBA | In-Person | Jan 28, 2027 | All | Unknown | 🔒 | Dec 30 |
 | Build for Illinois 2027 | School of Information Sciences | iSchool Hub, 4th Floor | In-Person | Jan 29–31, 2027 | All | $2,500 | 🔒 | Dec 15 |
 | ElleHacks | MLH | North York, Ontario, CA | In-Person | Jan 29–31, 2027 | College | Unknown | <a href="https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ElleHacks"></a> | Dec 13 |
 | HackCelerate'27 | Unknown | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India | In-Person | Jan 29–30, 2027 | All | Unknown | <a href="https://hackcelerate27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackCelerate'27"></a> | Dec 14 |
@@ -142,11 +140,13 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 <!-- TABLE_START past -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
 | --------- | --------- | -------- | ---- | ----- | ------- | ----- | ----- | ----- |
+| hack-mas | Unknown | Virtual | Virtual | Dec 29–30, 2026 | All | Unknown | <a href="https://hack-mas.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to hack-mas"></a> | Dec 20 |
 | ETHChiangmai & Longevity Hackathon 2026 | Unknown | 4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand | In-Person | Dec 26–27, 2026 | All | Unknown | <a href="https://chiangmai.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ETHChiangmai & Longevity Hackathon 2026"></a> | Dec 12 |
 | Larpathon | Ronak Sarda | Virtual | Virtual | Dec 22, 2026 | All | Unknown | 🔒 | Dec 14 |
 | Agora Edtech Sprint (HCM) | VisionTech | Vietnam | In-Person | Dec 22–28, 2026 | All | $8,000 | 🔒 | Dec 14 |
 | checkpoint x lineage — unfinished business | Checkpoint | Virtual | Virtual | Dec 21–27, 2026 | All | Unknown | 🔒 | Dec 14 |
 | Vibe Code Animated Maps | Mappi Studio | South Plainfield Library | In-Person | Dec 20, 2026 | All | Unknown | 🔒 | Nov 15 |
+| CrackleHacks | Deific Studios | Virtual | Virtual | Dec 20–30, 2026 | All | $20 | 🔒 | Nov 25 |
 | AI for Humanity | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 1 |
 | ForgeHacks December 2026 | ForgeHacks | Virtual | Virtual | Dec 20–27, 2026 | All | $11,808 | 🔒 | Dec 4 |
 | Global FinTech Innovation Challenge 2026 | GlobalInnovationLeague | Virtual | Virtual | Dec 20–27, 2026 | All | Unknown | 🔒 | Dec 6 |
