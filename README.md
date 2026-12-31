@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->819 hackathons tracked<!-- /STATS -->
+<!-- STATS -->820 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -121,6 +121,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Minefesto 2K27 | Unknown | Kolkata, West Bengal, India | In-Person | Feb 13–14, 2027 | All | Unknown | <a href="https://minefesto2k27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Minefesto 2K27"></a> | Dec 12 |
 | TreeHacks | Stanford University | Stanford, CA | In-Person | Feb 14–16, 2027 | College | Unknown | <a href="https://treehacks.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TreeHacks"></a> | Sep 3 |
 | MedTech Innovators Challenge | Unknown | Virtual | Virtual | Feb 15–17, 2027 | All | Unknown | <a href="https://medtech-innovators-challenge.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to MedTech Innovators Challenge"></a> | Dec 18 |
+| 72-Hour Research Hackathon 2027 | Hack Club | Virtual | Virtual | Feb 18–22, 2027 | High School | Unknown | <a href="https://hackathon.projectq2.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to 72-Hour Research Hackathon 2027"></a> | Dec 31 |
 | HACK2027 | Unknown | Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu, India | In-Person | Feb 18–19, 2027 | All | Unknown | <a href="https://hack2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HACK2027"></a> | Dec 12 |
 | doubleSlash 5.0 | Unknown | School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India | In-Person | Feb 27–28, 2027 | All | Unknown | <a href="https://doubleslash5.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to doubleSlash 5.0"></a> | Dec 12 |
 | RECKON 8.0 | Unknown | Unknown | In-Person | Feb 27–28, 2027 | All | Unknown | <a href="https://reckon8.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to RECKON 8.0"></a> | Dec 23 |
