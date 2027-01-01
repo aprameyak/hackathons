@@ -10,9 +10,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
 | --------- | --------- | -------- | ---- | ----- | ------- | ----- | ----- | ----- |
 | HACKRISE'26 | Mulearn MBCCET | Virtual | Virtual | Nov 29, 2026 – Jan 31, 2027 | All | Unknown | 🔒 | Nov 22 |
-| 305 CodeFest Edition December 2026 — 305Hackathons.vercel.app | COLORSTACKatFIU | Virtual | Virtual | Dec 1–31, 2026 | All | Unknown | 🔒 | Nov 16 |
 | HackTheFashion Global'26 | AI SKILLS LAB KIET | Virtual | Virtual | Dec 1, 2026 – Jan 15, 2027 | All | $10,000 | 🔒 | Nov 24 |
-| CSAI RESEARCH \| WINTER 26 | Cal Poly San Luis Obispo | Virtual | Virtual | Dec 8–31, 2026 | All | $1,000 | 🔒 | Dec 8 |
 | AI in Finance: Investing & Financial Decisions | Open Health AI Collective | Virtual | Virtual | Dec 10, 2026 – Jan 10, 2027 | All | Unknown | 🔒 | Dec 8 |
 | Syntax Hacks 2026 | Syntax Hacks Team | Virtual | Virtual | Dec 14, 2026 – Jan 17, 2027 | All | Unknown | 🔒 | Nov 21 |
 | CodeTheCure Winter Hackathon | CodeTheCure | Virtual | Virtual | Dec 19, 2026 – Jan 6, 2027 | All | Unknown | 🔒 | Nov 20 |
@@ -22,11 +20,10 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | 12 days of AI | Westwood AI Club | Virtual | Virtual | Dec 25, 2026 – Jan 14, 2027 | All | Unknown | 🔒 | Dec 14 |
 | HackTheCure | HackTheCure | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | 🔒 | Nov 16 |
 | VentureForge: Winter Break Startup Challenge | GlobalInnovationLeague | Virtual | Virtual | Dec 27, 2026 – Jan 3, 2027 | All | Unknown | 🔒 | Dec 24 |
-| evensonarisnord | HoustonHacks2026 | Virtual | Virtual | Dec 31, 2026 | All | $150 | 🔒 | Nov 15 |
 | HorizonFest 2027 | Unknown | Biratnagar International College, Brikuti Marg, Biratnagar, Koshi Province, Nepal | In-Person | Jan 1–2, 2027 | All | Unknown | <a href="https://horizonfest2027.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HorizonFest 2027"></a> | Dec 27 |
 | Interloop AI Hackathon | Interloop Consulting | Delhi NCR | In-Person | Jan 1–7, 2027 | All | Unknown | 🔒 | Dec 4 |
 | MOROCCO DEV CHALLENGE 2027 | Independent Student Organizer | Virtual | Virtual | Jan 1–8, 2027 | All | Unknown | 🔒 | Dec 1 |
-| New years goal hackothon | shrimat koti | Virtual | Virtual | Jan 1–7, 2027 | All | Unknown | <a href="https://thanksgiving-code.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to New years goal hackothon"></a> | Dec 31 |
+| New years goal hackothon | shrimat koti | Virtual | Virtual | Jan 1–7, 2027 | All | Unknown | 🔒 | Dec 31 |
 | Steel City Codes Healthcare Hackathon | Steel City Codes | Virtual | Virtual | Jan 1–15, 2027 | All | Unknown | 🔒 | Nov 24 |
 | FrostByte | Vraelis | Virtual | Virtual | Jan 2–10, 2027 | All | $500 | 🔒 | Dec 3 |
 | Interlake Programming Club 2026 Winter Hackathon | Interlake Programming Club | Interlake High School | In-Person | Jan 2–4, 2027 | All | Unknown | 🔒 | Dec 17 |
@@ -48,7 +45,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Haxiom Winter Hackathon | Haxiom | Redmond, WA, USA | In-Person | Jan 9–10, 2027 | All | Unknown | 🔒 | Dec 10 |
 | SB Hacks XIII | SB Hacks | Corwin Pavilion | In-Person | Jan 9–10, 2027 | All | Unknown | 🔒 | Dec 29 |
 | Students in AI Build Challenge | Students in AI | Virtual | Virtual | Jan 9 – Feb 1, 2027 | All | Unknown | 🔒 | Dec 10 |
-| UBC UX Hub: UXathon 2027 | UBC UX Hub | Irving K. Barber Library | In-Person | Jan 9–10, 2027 | All | Unknown | <a href="https://uxathon-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to UBC UX Hub: UXathon 2027"></a> | Dec 31 |
+| UBC UX Hub: UXathon 2027 | UBC UX Hub | Irving K. Barber Library | In-Person | Jan 9–10, 2027 | All | Unknown | 🔒 | Dec 31 |
 | Winter of Code 6.0 | Unknown | Unknown | In-Person | Jan 9–19, 2027 | All | Unknown | <a href="https://woc6.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Winter of Code 6.0"></a> | Dec 12 |
 | AI-Agentathon | Students in AI | Sri Eshwar College of Engineering | In-Person | Jan 12–18, 2027 | All | $375 | 🔒 | Dec 11 |
 | CODE RED 5.0 | ACIC-VGU Foundation | Jaipur, India | In-Person | Jan 13–17, 2027 | All | Unknown | 🔒 | Dec 24 |
@@ -144,6 +141,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 <!-- TABLE_START past -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
 | --------- | --------- | -------- | ---- | ----- | ------- | ----- | ----- | ----- |
+| evensonarisnord | HoustonHacks2026 | Virtual | Virtual | Dec 31, 2026 | All | $150 | 🔒 | Nov 15 |
 | hack-mas | Unknown | Virtual | Virtual | Dec 29–30, 2026 | All | Unknown | <a href="https://hack-mas.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to hack-mas"></a> | Dec 20 |
 | ETHChiangmai & Longevity Hackathon 2026 | Unknown | 4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand | In-Person | Dec 26–27, 2026 | All | Unknown | <a href="https://chiangmai.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to ETHChiangmai & Longevity Hackathon 2026"></a> | Dec 12 |
 | Larpathon | Ronak Sarda | Virtual | Virtual | Dec 22, 2026 | All | Unknown | 🔒 | Dec 14 |
@@ -181,6 +179,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | PromptWarsXSyntaxSquad | syntaxsquad | Virtual | Virtual | Dec 9, 2026 | All | Unknown | 🔒 | Nov 27 |
 | Circuitbreak 2026: Software Hackathon | GEAR Club | Gear Innovative International School | In-Person | Dec 8, 2026 | All | Unknown | 🔒 | Nov 30 |
 | HackRift 2026 | Singapore Institute of Technology | Virtual | Virtual | Dec 8–9, 2026 | All | $1,750 | 🔒 | Dec 6 |
+| CSAI RESEARCH \| WINTER 26 | Cal Poly San Luis Obispo | Virtual | Virtual | Dec 8–31, 2026 | All | $1,000 | 🔒 | Dec 8 |
 | Hack4Service: AcessHack | Hack4Service | Virtual | Virtual | Dec 7–18, 2026 | All | $35 | 🔒 | Dec 4 |
 | Hackstead: Winterfest | Hackstead | Virtual | Virtual | Dec 6–20, 2026 | All | $430 | 🔒 | Nov 21 |
 | TechArenaX Vibe Coding Challenge — Season 01 | TecharenaX | Virtual | Virtual | Dec 6–9, 2026 | All | $50 | 🔒 | Nov 26 |
@@ -199,6 +198,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | FRONTIER//26 | LoveHack | Virtual | Virtual | Dec 4–11, 2026 | All | Unknown | 🔒 | Nov 14 |
 | Open Sourcery F26 Showcase | Open Sourcery | University of Maryland – Iribe Center | In-Person | Dec 4–11, 2026 | All | Unknown | 🔒 | Nov 17 |
 | Women's Health Research Acceleration Challenge | Nucleate | Yale Labs | In-Person | Dec 4–6, 2026 | All | $1,000 | 🔒 | Nov 30 |
+| 305 CodeFest Edition December 2026 — 305Hackathons.vercel.app | COLORSTACKatFIU | Virtual | Virtual | Dec 1–31, 2026 | All | Unknown | 🔒 | Nov 16 |
 | Zyrelyx Global AI Hackathon | Zyrelyx | Virtual | Virtual | Dec 1–7, 2026 | All | $15,000 | 🔒 | Nov 24 |
 | EAS5440 Technology Innovation & Entrepreneurship (Fall 2026) | University of Penn | Virtual | Virtual | Nov 30 – Dec 5, 2026 | All | Unknown | 🔒 | Nov 23 |
 | Agentic AI @ UIUC x ElevenLabs: Voice Agents Build Night | Agentic AI @ UIUC | Sunset Studio, Siebel Center for Design | In-Person | Nov 30, 2026 | All | Unknown | 🔒 | Nov 28 |
@@ -834,7 +834,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | Hack The Nest | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://hackthenest.org" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack The Nest"></a> | Sep 3 |
 | Buildathon Berlin | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://buildathon.hoobit.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Buildathon Berlin"></a> | Sep 3 |
 | OneHacks V | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://onehacks.dev/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to OneHacks V"></a> | Sep 3 |
-| CyberUtsav 2.0 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://cyberutsav.com" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to CyberUtsav 2.0"></a> | Sep 3 |
+| CyberUtsav 2.0 | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | 🔒 | Sep 3 |
 | Hack Club | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://hackclub.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Club"></a> | Sep 3 |
 <!-- TABLE_END past -->
 
