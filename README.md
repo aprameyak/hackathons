@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->821 hackathons tracked<!-- /STATS -->
+<!-- STATS -->822 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -39,6 +39,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | NUS FinTech Summit 2027 | NUS Fintech Society | Virtual | Virtual | Jan 8–12, 2027 | All | Unknown | 🔒 | Dec 20 |
 | SheHacks+ 11 | MLH | London, Ontario, CA | In-Person | Jan 8–10, 2027 | College | Unknown | 🔒 | Dec 13 |
 | United Hacks V8 | Hack United | Virtual | Virtual | Jan 8–10, 2027 | All | $18,700 | 🔒 | Nov 21 |
+| CureHacks 2027 | CureOn | The Fallser Club | In-Person | Jan 9–10, 2027 | All | $1,750 | <a href="https://curehacks-2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to CureHacks 2027"></a> | Jan 1 |
 | DeFy'27 | MLH | Chennai, Tamil Nadu, IN | In-Person | Jan 9–10, 2027 | College | Unknown | <a href="https://defy.daocommunity.in/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeFy%2727" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DeFy'27"></a> | Dec 15 |
 | DeltaHacks | MLH | Hamilton, Ontario, CA | In-Person | Jan 9–10, 2027 | College | Unknown | <a href="https://www.deltahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeltaHacks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DeltaHacks"></a> | Dec 13 |
 | Flat Hack | Unknown | Noida, Uttar Pradesh, India | In-Person | Jan 9–10, 2027 | All | $100 | <a href="https://flat-hack.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Flat Hack"></a> | Dec 24 |

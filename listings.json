@@ -8844,6 +8844,18 @@
     "date_added": "2026-12-31"
   },
   {
+    "name": "CureHacks 2027",
+    "organizer": "CureOn",
+    "location": "The Fallser Club",
+    "mode": "In-Person",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "open_to": "All",
+    "prize_pool": "$1,750",
+    "url": "https://curehacks-2027.devpost.com/",
+    "date_added": "2027-01-01"
+  },
+  {
     "name": "AI-Agentathon",
     "organizer": "Students in AI",
     "location": "Sri Eshwar College of Engineering",
