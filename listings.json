@@ -9672,6 +9672,18 @@
     "date_added": "2026-12-12"
   },
   {
+    "name": "CODERAVE 2.0",
+    "organizer": "Unknown",
+    "location": "Unknown",
+    "mode": "In-Person",
+    "start_date": "2027-02-13",
+    "end_date": "2027-02-14",
+    "open_to": "All",
+    "prize_pool": "Unknown",
+    "url": "https://coderave-2.devfolio.co",
+    "date_added": "2027-01-01"
+  },
+  {
     "name": "TreeHacks",
     "organizer": "Stanford University",
     "location": "Stanford, CA",
