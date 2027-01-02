@@ -4,7 +4,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 
 **Legend:** 🔒 = Registration closed · Dates TBA = the source didn't list dates yet
 
-<!-- STATS -->822 hackathons tracked<!-- /STATS -->
+<!-- STATS -->823 hackathons tracked<!-- /STATS -->
 
 <!-- TABLE_START listings -->
 | Hackathon | Organizer | Location | Mode | Dates | Open To | Prize | Apply | Added |
@@ -79,6 +79,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | TechNova | MLH | Waterloo, Ontario, CA | In-Person | Jan 22–24, 2027 | College | Unknown | <a href="https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to TechNova"></a> | Dec 13 |
 | BrewHacks 2027 | COFFEE at UC Davis | Virtual | Virtual | Jan 23, 2027 | All | Unknown | 🔒 | Dec 28 |
 | CODE RED 5.0 Designathon | Encode | Jaipur | In-Person | Jan 23–24, 2027 | All | Unknown | 🔒 | Dec 24 |
+| HackEMinds 2027 | MakEMinds | Virtual | Virtual | Jan 23–24, 2027 | All | Unknown | <a href="https://hackeminds2027.devpost.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to HackEMinds 2027"></a> | Jan 2 |
 | JerseyJam | NJhackers | Virtual | Virtual | Jan 23–30, 2027 | All | $1,000 | 🔒 | Dec 20 |
 | DevNexus Vidisha | Unknown | V V NATU COMPUTER CENTER, SATI Campus, Vidisha, Madhya Pradesh, India | In-Person | Jan 24, 2027 | All | Unknown | <a href="https://devnexus-3.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to DevNexus Vidisha"></a> | Dec 15 |
 | Hack Nexus 2027 | Unknown | Ratan Tata Maharashtra State Skills University - Nagpur, Sarvetra Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra, India | In-Person | Jan 24, 2027 | All | $100 | <a href="https://hack-nexus.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack Nexus 2027"></a> | Dec 12 |
@@ -132,9 +133,7 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | CUREX 2K27 National-Level Hackathon | Unknown | Virtual | Virtual | Mar 25–27, 2027 | All | Unknown | <a href="https://curex-2k27.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to CUREX 2K27 National-Level Hackathon"></a> | Dec 27 |
 | Touch Some Grass | Unknown | Chennai, Tamil Nadu, India | In-Person | Mar 28–30, 2027 | All | Unknown | <a href="https://touch-some-grass.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Touch Some Grass"></a> | Dec 12 |
 | Susegad Sprint 2027 | Unknown | Virtual | Virtual | Apr 21 – May 14, 2027 | All | Unknown | <a href="https://susegad-sprint-1.devfolio.co" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Susegad Sprint 2027"></a> | Dec 31 |
-| EvoHacks II | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://evohacks.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to EvoHacks II"></a> | Nov 17 |
 | FIrebird Hacks | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://ahs.phoenixbot.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to FIrebird Hacks"></a> | Dec 23 |
-| Hack The Rex | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hacktherex.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack The Rex"></a> | Nov 17 |
 | NextGen STEM Hackathon | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.nextgenstem.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to NextGen STEM Hackathon"></a> | Dec 4 |
 <!-- TABLE_END listings -->
 
@@ -263,6 +262,8 @@ A curated, auto-updating list of upcoming CS hackathons — scraped hourly from 
 | RAMHACK Mini 2026 | Fordham University | Fordham University at Lincoln Center | In-Person | Nov 18, 2026 | All | $470 | 🔒 | Nov 16 |
 | SMBP FinHack | Small Money, Big Plan | Virtual | Virtual | Nov 18–20, 2026 | All | Unknown | 🔒 | Nov 17 |
 | HudHackHer 2026 | University of Huddersfield | Study Mill, Haslett Building | In-Person | Nov 18, 2026 | All | Unknown | 🔒 | Nov 18 |
+| EvoHacks II | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://evohacks.xyz/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to EvoHacks II"></a> | Nov 17 |
+| Hack The Rex | Hack Club | Virtual | Virtual | Dates TBA | High School | Unknown | <a href="https://www.hacktherex.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply to Hack The Rex"></a> | Nov 17 |
 | Diwali Festiverse: The Agent-to-Agent Hackathon (India Edition) | hidevs | OJone Building, Bengaluru. | In-Person | Nov 17–24, 2026 | All | $900 | 🔒 | Nov 14 |
 | Bharat Builds Tour | Hackers Unity | jaipur | In-Person | Nov 16–17, 2026 | All | Unknown | 🔒 | Nov 7 |
 | BuildyourOwnWebsite | Roxten Studios | Virtual | Virtual | Nov 16–25, 2026 | All | Unknown | 🔒 | Nov 14 |
